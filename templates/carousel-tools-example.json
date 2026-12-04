@@ -1,0 +1,12 @@
+{
+  "slides": [
+    {"kind": "cover", "theme": "dark", "kicker": "Free creator tools", "title": "6 free tools I built for <span class='accent'>creators.</span>", "sub": "All in your browser. Save this post."},
+    {"kind": "point", "theme": "light", "num": "1", "title": "Video Compressor", "sub": "Shrink big videos right in your browser. Your file never leaves your device."},
+    {"kind": "point", "theme": "dark", "num": "2", "title": "QR Code Maker", "sub": "A QR code for your shop counter, menu or event, in seconds."},
+    {"kind": "point", "theme": "light", "num": "3", "title": "PDF tools", "sub": "Unlock PDFs, add page numbers and summarise long documents."},
+    {"kind": "point", "theme": "dark", "num": "4", "title": "Meta Title Generator", "sub": "Write page titles that get clicked in Google."},
+    {"kind": "point", "theme": "light", "num": "5", "title": "SVG Editor", "sub": "Tweak icons and logos without opening design software."},
+    {"kind": "point", "theme": "dark", "num": "6", "title": "Font Detector", "sub": "Hover any text on a website to see its font and size. A free Chrome extension."},
+    {"kind": "cta", "theme": "light", "kicker": "30+ free tools in one place", "title": "Bookmark it. <span class='accent'>You'll need one this week.</span>", "sub": "Plus a free link page for your bio.", "cta": "contentanchor.com"}
+  ]
+}

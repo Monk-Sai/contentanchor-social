@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;font-family:'DM Sans',sans-serif;background:#14132B;color:#fff}
+#stage{position:absolute;inset:0}
+.caption{position:absolute;left:80px;right:80px;top:170px;font-family:'Poppins',sans-serif;font-weight:700;font-size:88px;line-height:1.05;letter-spacing:-1.5px;text-align:center}
+.accent{color:#FF6B2C}
+.phone{position:absolute;left:190px;top:440px;width:700px;height:1100px;border-radius:70px;background:#fff;box-shadow:0 40px 120px rgba(0,0,0,.45);overflow:hidden;padding:70px 50px}
+.avatar{width:150px;height:150px;border-radius:75px;background:#d9d6e3;margin:0 auto 26px}
+.name{color:#14132B;text-align:center;font-weight:700;font-size:40px;margin-bottom:50px}
+.plain .btn{background:#eceaf2;color:#55546a;font-size:32px;font-weight:600;text-align:center;padding:30px;border-radius:18px;margin-bottom:22px}
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.tile{border-radius:28px;padding:30px;color:#fff;font-weight:700;font-size:32px;display:flex;align-items:flex-end;min-height:200px}
+.t1{grid-column:span 2;min-height:290px;background:linear-gradient(135deg,#FF6B2C,#ff9a5c)}
+.t2{background:#14132B}
+.t3{background:#7b5cff}
+.t4{background:#1fb68a}
+.t5{background:#ffcc33;color:#14132B}
+.tag{position:absolute;bottom:300px;left:0;right:0;text-align:center;font-size:46px;font-weight:700}
+.end{position:absolute;inset:0;background:#FF6B2C;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px}
+.end .big{font-family:'Poppins',sans-serif;font-size:96px;font-weight:700;letter-spacing:-1px}
+.end .small{font-size:46px;font-weight:600}
+</style></head>
+<body><div id="stage"></div>
+<script>
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-clamp(x),3);
+const stage=document.getElementById('stage');
+const plain=`<div class="phone plain" id="ph"><div class="avatar"></div><div class="name">@yourname</div>
+${['My website','Shop','YouTube','Newsletter','Podcast','Contact'].map(l=>`<div class="btn">${l}</div>`).join('')}</div>`;
+const bento=`<div class="phone" id="ph"><div class="avatar"></div><div class="name">@yourname</div><div class="bento">
+<div class="tile t1" id="b1">New video is live &rarr;</div><div class="tile t2" id="b2">Shop my gear</div>
+<div class="tile t3" id="b3">Newsletter</div><div class="tile t4" id="b4">Podcast</div><div class="tile t5" id="b5">Work with me</div></div></div>`;
+window.render=function(t){
+  let html='';
+  if(t<5.5){
+    const a=ease(t/0.6);
+    html=`<div class="caption" style="opacity:${a};transform:translateY(${(1-a)*40}px)">Does your link page<br>look like <span class="accent">this?</span></div>`+plain;
+    if(t>2.6){const b=ease((t-2.6)/0.5);html+=`<div class="tag" style="opacity:${b}">Same grey buttons as everyone else.</div>`;}
+  } else if(t<12){
+    const lt=t-5.5;
+    const a=ease(lt/0.5);
+    html=`<div class="caption" style="opacity:${a}">Same links.<br><span class="accent">Bento layout.</span></div>`+bento;
+    if(lt>7) html+='';
+  } else {
+    html=`<div class="end"><div class="big">ContentLinks</div><div class="small">Free link pages that look like you</div><div class="small" style="margin-top:40px;background:#14132B;padding:22px 40px;border-radius:24px">contentanchor.com</div></div>`;
+  }
+  stage.innerHTML=html;
+  if(t>=5.5&&t<12){
+    const lt=t-5.5;
+    ['b1','b2','b3','b4','b5'].forEach((id,i)=>{const e=document.getElementById(id);const k=ease((lt-0.4-i*0.25)/0.45);e.style.opacity=k;e.style.transform=`scale(${0.85+0.15*k})`;});
+    const ph=document.getElementById('ph');ph.style.transform=`scale(${1+0.04*clamp((lt-3)/4)})`;
+  }
+  if(t>=12){const e=stage.querySelector('.end');const k=ease((t-12)/0.4);e.style.opacity=k;}
+};
+window.render(0);
+</script></body></html>

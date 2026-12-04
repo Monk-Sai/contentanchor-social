@@ -1,0 +1,11 @@
+{
+  "slides": [
+    {"kind": "cover", "theme": "light", "kicker": "Link in bio", "title": "Your link in bio is <span class='accent'>losing clicks.</span>", "sub": "5 fixes that take 10 minutes."},
+    {"kind": "point", "theme": "light", "num": "1", "title": "Put one link first.", "sub": "Visitors decide in seconds. Lead with the one thing you want clicked this week."},
+    {"kind": "point", "theme": "dark", "num": "2", "title": "Keep it to 5 links.", "sub": "Every extra link splits attention. Archive the ones nobody needs right now."},
+    {"kind": "point", "theme": "light", "num": "3", "title": "Say what happens on click.", "sub": "Vague buttons get skipped.", "bad": "Shop", "good": "Shop the gear I use daily"},
+    {"kind": "point", "theme": "dark", "num": "4", "title": "Make it look like you.", "sub": "Your colours, your photos, your fonts. A plain list looks like everyone else's."},
+    {"kind": "point", "theme": "light", "num": "5", "title": "Check what gets clicked.", "sub": "Move the winners up. Delete what nobody taps. Repeat every month."},
+    {"kind": "cta", "theme": "dark", "kicker": "Save this for your next bio refresh", "title": "Build a link page that <span class='accent'>looks like you.</span>", "sub": "Bento-style link pages with click analytics. Free forever.", "cta": "contentanchor.com"}
+  ]
+}

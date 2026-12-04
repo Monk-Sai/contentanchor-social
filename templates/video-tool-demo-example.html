@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;font-family:'DM Sans',sans-serif;background:#FFF6EE;color:#14132B}
+#stage{position:absolute;inset:0}
+.caption{position:absolute;left:80px;right:80px;top:200px;font-family:'Poppins',sans-serif;font-weight:700;font-size:92px;line-height:1.05;letter-spacing:-1.5px;text-align:center}
+.accent{color:#FF6B2C}
+.huge{position:absolute;left:0;right:0;top:640px;text-align:center;font-family:'Poppins',sans-serif;font-size:300px;font-weight:700;color:#FF6B2C;letter-spacing:-6px}
+.sub{position:absolute;left:80px;right:80px;top:1060px;text-align:center;font-size:56px;font-weight:600;color:#5B5A72}
+.card{position:absolute;left:110px;right:110px;top:600px;background:#fff;border-radius:48px;box-shadow:0 30px 90px rgba(20,19,43,.15);padding:70px}
+.drop{border:5px dashed #ffb48f;border-radius:32px;height:360px;display:flex;align-items:center;justify-content:center;font-size:46px;font-weight:600;color:#c9653a}
+.file{display:flex;align-items:center;gap:30px;font-size:44px;font-weight:700}
+.icon{width:110px;height:130px;border-radius:18px;background:#14132B;color:#fff;display:flex;align-items:center;justify-content:center;font-size:34px}
+.bar{margin-top:60px;height:44px;border-radius:22px;background:#f1ece8;overflow:hidden}
+.fill{height:100%;background:#FF6B2C;border-radius:22px}
+.status{margin-top:40px;font-size:44px;font-weight:600;color:#5B5A72}
+.done{color:#1a9f72}
+.lock{position:absolute;left:80px;right:80px;top:1420px;text-align:center;font-size:50px;font-weight:700}
+.end{position:absolute;inset:0;background:#14132B;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px}
+.end .big{font-family:'Poppins',sans-serif;font-size:90px;font-weight:700;text-align:center;line-height:1.1}
+.end .small{font-size:46px;font-weight:600}
+</style></head>
+<body><div id="stage"></div>
+<script>
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-clamp(x),3);
+const stage=document.getElementById('stage');
+window.render=function(t){
+  let h='';
+  if(t<3.5){
+    const a=ease(t/0.5), b=ease((t-0.6)/0.5), c=ease((t-1.6)/0.5);
+    h=`<div class="caption" style="opacity:${a}">Video too big<br>to <span class="accent">send?</span></div>
+       <div class="huge" style="opacity:${b};transform:scale(${0.8+0.2*b})">200 MB</div>
+       <div class="sub" style="opacity:${c}">Email and chat apps say no.</div>`;
+  } else if(t<12.5){
+    const lt=t-3.5;
+    const a=ease(lt/0.5);
+    let inner='';
+    if(lt<1.6){inner=`<div class="drop">Drop your video here</div>`;}
+    else{
+      const p=clamp((lt-2.0)/4.5);
+      const done=p>=1;
+      inner=`<div class="file"><div class="icon">MP4</div><div>my-video.mp4<br><span style="font-weight:500;color:#5B5A72;font-size:38px">200 MB</span></div></div>
+      <div class="bar"><div class="fill" style="width:${Math.round(p*100)}%"></div></div>
+      <div class="status ${done?'done':''}">${done?'Done. Smaller file, ready to send.':'Compressing in your browser... '+Math.round(p*100)+'%'}</div>`;
+    }
+    h=`<div class="caption" style="opacity:${a}">Compress it<br><span class="accent">in your browser.</span></div><div class="card">${inner}</div>`;
+    if(lt>3) {const k=ease((lt-3)/0.5);h+=`<div class="lock" style="opacity:${k}">No upload. Your file never<br>leaves your device.</div>`;}
+  } else {
+    const k=ease((t-12.5)/0.4);
+    h=`<div class="end" style="opacity:${k}"><div class="big">Free Video<br>Compressor</div><div class="small" style="margin-top:30px;background:#FF6B2C;padding:22px 40px;border-radius:24px">contentanchor.com</div></div>`;
+  }
+  stage.innerHTML=h;
+};
+window.render(0);
+</script></body></html>

@@ -1,0 +1,28 @@
+{
+  "x": [
+    {"date": "2026-12-07", "needs_input": true, "text": "$0 revenue.\n[X] people using my tools every week.\n\nThe product works. The pricing doesn't, yet.\n\nFixing that next."},
+    {"date": "2026-12-08", "text": "Your link page gets a few seconds of attention.\n\nPut the one link you want clicked this week at the top.\n\nEverything else can wait."},
+    {"date": "2026-12-09", "text": "Why I give away 30+ tools for free:\n\nFree tools bring people in through search.\nUseful tools build trust.\nTrust sells the paid product.\n\nRevenue so far: $0.\nStill betting on it."},
+    {"date": "2026-12-10", "thread": [
+      "5 schema mistakes I see on almost every site I audit:",
+      "1. Two BreadcrumbLists on one page.\n\nYour CMS adds one, a plugin or template adds another. Webflow does this. Google gets two answers and trusts neither.",
+      "2. Marking up things users can't see.\n\nGoogle's guidelines say structured data should describe what's actually on the page. Hidden FAQ schema is asking for trouble.",
+      "3. Organization schema with no sameAs.\n\nList the X, LinkedIn and YouTube accounts that are yours. It's how Google connects your brand across the web.",
+      "4. The wrong type.\n\nA free online tool isn't a Product with no price. SoftwareApplication or WebApplication fits better.",
+      "5. Never validating.\n\nRun the URL through Google's Rich Results Test before you ship. It takes 30 seconds."
+    ]},
+    {"date": "2026-12-11", "text": "Creators: what's on your link page that nobody ever clicks?\n\nAsking for research. Might turn the answers into a free tool."},
+    {"date": "2026-12-12", "needs_input": true, "text": "What I shipped this week:\n\n→ [thing 1]\n→ [thing 2]\n→ [thing 3]\n\nWhat did you ship?"},
+    {"date": "2026-12-13", "text": "One week of posting every day as a solo founder.\n\nThe hard part isn't ideas. It's hitting post when it feels like nobody's watching.\n\nWeek 2 starts tomorrow."}
+  ],
+  "instagram": [
+    {"date": "2026-12-07", "type": "carousel", "assets": "carousel-dec07/slide-01..07.png", "caption": "Your link in bio is often the first thing a new follower taps. Make those few seconds count.\n\nSave this for your next bio refresh, and send it to a creator friend whose link page needs help.\n\nBuild a free link page at contentanchor.com (link in bio).\n\n#linkinbio #contentcreator #creatortips #instagramtips #personalbranding"},
+    {"date": "2026-12-08", "type": "reel", "assets": "video/reel-dec08-linkpage.mp4", "caption": "Same links, better page. Which one would you tap?\n\nBuild a bento-style link page for free with ContentLinks at contentanchor.com\n\n#linkinbio #contentcreator #creatortips #smallbusiness #branding"},
+    {"date": "2026-12-10", "type": "reel", "assets": "video/reel-dec10-compressor.mp4", "caption": "Video too big to send? Compress it right in your browser. No upload, and your file never leaves your device.\n\nFree at contentanchor.com\n\n#videoediting #contentcreator #creatortools #freetools #videotips"},
+    {"date": "2026-12-12", "type": "carousel", "assets": "carousel-dec12/slide-01..08.png", "caption": "6 free tools I built for creators. All of them run in your browser.\n\nSave this so it's there when you need it. Which tool should I build next? Tell me below.\n\n#creatortools #freetools #contentcreator #smallbusiness #productivity"}
+  ],
+  "youtube": [
+    {"date": "2026-12-08", "assets": "video/reel-dec08-linkpage.mp4", "title": "Your link in bio looks like everyone else's #shorts", "description": "Same links, bento layout. Build a free link page with ContentLinks: https://contentanchor.com"},
+    {"date": "2026-12-10", "assets": "video/reel-dec10-compressor.mp4", "title": "Compress a 200 MB video without uploading it #shorts", "description": "Free Video Compressor that runs in your browser. Your file never leaves your device: https://contentanchor.com"}
+  ]
+}
