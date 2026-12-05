@@ -10,6 +10,7 @@ Raw link pattern: `https://raw.githubusercontent.com/Monk-Sai/contentanchor-soci
 - `scripts/carousel.py`: renders 1080x1350 carousel slides from a JSON spec. `python3 scripts/carousel.py spec.json out_dir`
 - `scripts/video_render.py`: renders a 1080x1920, 30 fps video from an HTML page that exposes `window.render(t)`. `python3 scripts/video_render.py page.html out.mp4 SECONDS`, or `... --frames 2,8` to save stills to check first.
 - `templates/`: working examples of both formats from week 1.
+- `showcase/`: demo link page screenshots pushed by Claude Code from the app codebase, for Pinterest and Instagram. See `showcase/README.md`.
 
 ## Brand and style rules
 
