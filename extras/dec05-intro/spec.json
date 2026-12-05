@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"kind": "cover", "theme": "dark", "kicker": "Hello, Instagram", "title": "We make free tools for <span class='accent'>creators.</span>", "sub": "Here's what you'll find on this page."},
+    {"kind": "point", "theme": "light", "num": "1", "title": "Link pages that look like you.", "sub": "Bento-style link-in-bio pages with click analytics. Free forever."},
+    {"kind": "point", "theme": "dark", "num": "2", "title": "30+ free browser tools.", "sub": "Compress videos, fix PDFs, make QR codes and write better titles."},
+    {"kind": "point", "theme": "light", "num": "3", "title": "Tips you can use today.", "sub": "Link in bio, content and SEO tips, every week."},
+    {"kind": "cta", "theme": "dark", "kicker": "Built by a solo founder", "title": "Follow for weekly <span class='accent'>creator tips.</span>", "sub": "Try the tools free.", "cta": "contentanchor.com"}
+  ]
+}
