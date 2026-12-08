@@ -1,0 +1,22 @@
+{
+  "template": "Fitness Coach",
+  "theme": "Lavender",
+  "tier": "premium",
+  "niche": "fitness coaches",
+  "page_name": "Wren Halvorsen",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/coaches",
+  "demo_url": "https://contentanchor.com/demo-wren-halvorsen",
+  "features": [
+    "Coaching plans with prices",
+    "Animated heading",
+    "First-month discount code",
+    "Pay for a form check"
+  ],
+  "alt": "A lilac link-in-bio page for a made-up San Diego strength coach, with an orange kettlebell header, a violet heading and two coaching plan cards with prices.",
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}

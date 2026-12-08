@@ -1,0 +1,22 @@
+{
+  "template": "Salon",
+  "theme": "Candy",
+  "tier": "free",
+  "niche": "nail and brow salons",
+  "page_name": "Taffy + Tint",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/salons",
+  "demo_url": "https://contentanchor.com/demo-taffy-and-tint",
+  "features": [
+    "Nail art carousel with prices",
+    "Book button",
+    "WhatsApp and call buttons",
+    "Opening hours with open now"
+  ],
+  "alt": "A bubblegum pink link page for Taffy + Tint, a nail and brow studio in Austin, with a pink nail avatar, a Book button, a carousel of nail art with prices and a berry to grape brows card.",
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}

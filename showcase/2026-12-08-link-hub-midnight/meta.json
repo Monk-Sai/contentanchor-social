@@ -1,0 +1,22 @@
+{
+  "template": "Link Hub",
+  "theme": "Midnight",
+  "tier": "free",
+  "niche": "ceramics creators",
+  "page_name": "Speckle & Spin",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/creators",
+  "demo_url": "https://contentanchor.com/demo-speckle-spin",
+  "features": [
+    "Photo link cards",
+    "Dark Midnight theme",
+    "NEW corner ribbon",
+    "Sky blue shop button"
+  ],
+  "alt": "A dark link in bio page for a made-up Bengaluru pottery studio, with a photo card for a new speckled mug drop marked NEW, a sky blue shop button and a photo card for a Saturday wheel class showing a teacher guiding a child's hands on the wheel.",
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "template": "Creative Grid",
+  "theme": "Poster",
+  "tier": "free",
+  "niche": "photographers",
+  "page_name": "Maren Tolliver",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/photographers",
+  "demo_url": "https://contentanchor.com/demo-maren-tolliver",
+  "features": [
+    "Three-column photo grid",
+    "Bold yellow poster theme",
+    "Swipeable photo series",
+    "Prints and bookings links"
+  ],
+  "alt": "A photographer's link page in bold yellow with a big yellow name on a black card, a red hills feature photo, print and booking tiles and a row of desert photos.",
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}

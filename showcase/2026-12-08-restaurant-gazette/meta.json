@@ -1,0 +1,22 @@
+{
+  "template": "Restaurant",
+  "theme": "Gazette",
+  "tier": "free",
+  "niche": "restaurants",
+  "page_name": "Trattoria Pioggerella",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/restaurants",
+  "demo_url": "https://contentanchor.com/demo-pioggerella",
+  "features": [
+    "Tonight's plates with prices",
+    "Reserve a table button",
+    "Opening hours with open now",
+    "Newspaper style menu"
+  ],
+  "alt": "A cream newspaper style link page for a made-up Portland pasta trattoria, with a forkful of fresh tagliatelle, a red reserve button and photo cards of tonight's pasta with prices.",
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "template": "Boutique Hotel",
+  "theme": "Atelier",
+  "tier": "premium",
+  "niche": "boutique hotels",
+  "page_name": "Casa Laterita",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/hotels",
+  "demo_url": "https://contentanchor.com/demo-casa-laterita",
+  "features": [
+    "Full-bleed hero photo header",
+    "Room cards priced per night",
+    "Book-direct discount code",
+    "Booking deposit card",
+    "WhatsApp button"
+  ],
+  "alt": "Phone screenshot of a boutique hotel link page with a white courtyard pool header, amenity tags and two room cards priced per night in rupees.",
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}

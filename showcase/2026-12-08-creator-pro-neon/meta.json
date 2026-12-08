@@ -1,0 +1,23 @@
+{
+  "template": "Creator Pro",
+  "theme": "Neon",
+  "tier": "premium",
+  "niche": "musicians",
+  "page_name": "Koel Static",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/musicians",
+  "demo_url": "https://contentanchor.com/demo-koel-static",
+  "features": [
+    "Stage-light hero header",
+    "Show dates and tickets",
+    "Vinyl and merch for sale",
+    "Merch discount code",
+    "Neon glow theme"
+  ],
+  "alt": "A dark neon link page for Koel Static, a synth-pop artist from Mumbai, with a stage-light header, the new single, a vinyl LP for sale and Spotify and Apple Music links.",
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "template": "Florist",
+  "theme": "Peach Sky",
+  "tier": "premium",
+  "niche": "florists",
+  "page_name": "Sorrel & Plum",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/florists",
+  "demo_url": "https://contentanchor.com/demo-sorrel-plum",
+  "features": [
+    "Peony photo header",
+    "Bouquets with prices and Buy buttons",
+    "First-order discount code",
+    "Delivery days note",
+    "Peach sky wallpaper"
+  ],
+  "alt": "A Brooklyn florist link page with a close-up coral peony header fading into a peach sky wallpaper, a dark serif name, a first-order discount code and two bouquet cards with prices and Buy buttons.",
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}
