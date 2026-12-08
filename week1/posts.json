@@ -1,28 +1,162 @@
 {
-  "x": [
-    {"date": "2026-12-07", "needs_input": true, "text": "$0 revenue.\n[X] people using my tools every week.\n\nThe product works. The pricing doesn't, yet.\n\nFixing that next."},
-    {"date": "2026-12-08", "text": "Your link page gets a few seconds of attention.\n\nPut the one link you want clicked this week at the top.\n\nEverything else can wait."},
-    {"date": "2026-12-09", "text": "Why I give away 30+ tools for free:\n\nFree tools bring people in through search.\nUseful tools build trust.\nTrust sells the paid product.\n\nRevenue so far: $0.\nStill betting on it."},
-    {"date": "2026-12-10", "thread": [
-      "5 schema mistakes I see on almost every site I audit:",
-      "1. Two BreadcrumbLists on one page.\n\nYour CMS adds one, a plugin or template adds another. Webflow does this. Google gets two answers and trusts neither.",
-      "2. Marking up things users can't see.\n\nGoogle's guidelines say structured data should describe what's actually on the page. Hidden FAQ schema is asking for trouble.",
-      "3. Organization schema with no sameAs.\n\nList the X, LinkedIn and YouTube accounts that are yours. It's how Google connects your brand across the web.",
-      "4. The wrong type.\n\nA free online tool isn't a Product with no price. SoftwareApplication or WebApplication fits better.",
-      "5. Never validating.\n\nRun the URL through Google's Rich Results Test before you ship. It takes 30 seconds."
-    ]},
-    {"date": "2026-12-11", "text": "Creators: what's on your link page that nobody ever clicks?\n\nAsking for research. Might turn the answers into a free tool."},
-    {"date": "2026-12-12", "needs_input": true, "text": "What I shipped this week:\n\n→ [thing 1]\n→ [thing 2]\n→ [thing 3]\n\nWhat did you ship?"},
-    {"date": "2026-12-13", "text": "One week of posting every day as a solo founder.\n\nThe hard part isn't ideas. It's hitting post when it feels like nobody's watching.\n\nWeek 2 starts tomorrow."}
-  ],
-  "instagram": [
-    {"date": "2026-12-07", "type": "carousel", "assets": "carousel-dec07/slide-01..07.png", "caption": "Your link in bio is often the first thing a new follower taps. Make those few seconds count.\n\nSave this for your next bio refresh, and send it to a creator friend whose link page needs help.\n\nBuild a free link page at contentanchor.com (link in bio).\n\n#linkinbio #contentcreator #creatortips #instagramtips #personalbranding"},
-    {"date": "2026-12-08", "type": "reel", "assets": "video/reel-dec08-linkpage.mp4", "caption": "Same links, better page. Which one would you tap?\n\nBuild a bento-style link page for free with ContentLinks at contentanchor.com\n\n#linkinbio #contentcreator #creatortips #smallbusiness #branding"},
-    {"date": "2026-12-10", "type": "reel", "assets": "video/reel-dec10-compressor.mp4", "caption": "Video too big to send? Compress it right in your browser. No upload, and your file never leaves your device.\n\nFree at contentanchor.com\n\n#videoediting #contentcreator #creatortools #freetools #videotips"},
-    {"date": "2026-12-12", "type": "carousel", "assets": "carousel-dec12/slide-01..08.png", "caption": "6 free tools I built for creators. All of them run in your browser.\n\nSave this so it's there when you need it. Which tool should I build next? Tell me below.\n\n#creatortools #freetools #contentcreator #smallbusiness #productivity"}
-  ],
-  "youtube": [
-    {"date": "2026-12-08", "assets": "video/reel-dec08-linkpage.mp4", "title": "Your link in bio looks like everyone else's #shorts", "description": "Same links, bento layout. Build a free link page with ContentLinks: https://contentanchor.com"},
-    {"date": "2026-12-10", "assets": "video/reel-dec10-compressor.mp4", "title": "Compress a 200 MB video without uploading it #shorts", "description": "Free Video Compressor that runs in your browser. Your file never leaves your device: https://contentanchor.com"}
-  ]
+ "x": [
+  {
+   "date": "2026-12-07",
+   "needs_input": true,
+   "text": "$0 revenue.\n[X] people using my tools every week.\n\nThe product works. The pricing doesn't, yet.\n\nFixing that next."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Your link page gets a few seconds of attention.\n\nPut the one link you want clicked this week at the top.\n\nEverything else can wait."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Why I give away 30+ tools for free:\n\nFree tools bring people in through search.\nUseful tools build trust.\nTrust sells the paid product.\n\nRevenue so far: $0.\nStill betting on it."
+  },
+  {
+   "date": "2026-12-10",
+   "thread": [
+    "5 schema mistakes I see on almost every site I audit:",
+    "1. Two BreadcrumbLists on one page.\n\nYour CMS adds one, a plugin or template adds another. Webflow does this. Google gets two answers and trusts neither.",
+    "2. Marking up things users can't see.\n\nGoogle's guidelines say structured data should describe what's actually on the page. Hidden FAQ schema is asking for trouble.",
+    "3. Organization schema with no sameAs.\n\nList the X, LinkedIn and YouTube accounts that are yours. It's how Google connects your brand across the web.",
+    "4. The wrong type.\n\nA free online tool isn't a Product with no price. SoftwareApplication or WebApplication fits better.",
+    "5. Never validating.\n\nRun the URL through Google's Rich Results Test before you ship. It takes 30 seconds."
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Creators: what's on your link page that nobody ever clicks?\n\nAsking for research. Might turn the answers into a free tool."
+  },
+  {
+   "date": "2026-12-12",
+   "needs_input": true,
+   "text": "What I shipped this week:\n\n→ [thing 1]\n→ [thing 2]\n→ [thing 3]\n\nWhat did you ship?"
+  },
+  {
+   "date": "2026-12-13",
+   "text": "One week of posting every day as a solo founder.\n\nThe hard part isn't ideas. It's hitting post when it feels like nobody's watching.\n\nWeek 2 starts tomorrow."
+  }
+ ],
+ "instagram": [
+  {
+   "date": "2026-12-07",
+   "type": "carousel",
+   "assets": "carousel-dec07/slide-01..07.png",
+   "caption": "Your link in bio is often the first thing a new follower taps. Make those few seconds count.\n\nSave this for your next bio refresh, and send it to a creator friend whose link page needs help.\n\nBuild a free link page at contentanchor.com (link in bio).\n\n#linkinbio #contentcreator #creatortips #instagramtips #personalbranding"
+  },
+  {
+   "date": "2026-12-08",
+   "type": "reel",
+   "assets": "video/reel-dec08-linkpage.mp4",
+   "caption": "Same links, better page. Which one would you tap?\n\nBuild a bento-style link page for free with ContentLinks at contentanchor.com\n\n#linkinbio #contentcreator #creatortips #smallbusiness #branding"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "reel",
+   "assets": "video/reel-dec10-compressor.mp4",
+   "caption": "Video too big to send? Compress it right in your browser. No upload, and your file never leaves your device.\n\nFree at contentanchor.com\n\n#videoediting #contentcreator #creatortools #freetools #videotips"
+  },
+  {
+   "date": "2026-12-12",
+   "type": "carousel",
+   "assets": "carousel-dec12/slide-01..08.png",
+   "caption": "6 free tools I built for creators. All of them run in your browser.\n\nSave this so it's there when you need it. Which tool should I build next? Tell me below.\n\n#creatortools #freetools #contentcreator #smallbusiness #productivity"
+  },
+  {
+   "date": "2026-12-13",
+   "type": "carousel",
+   "assets": [
+    "week1/dec13-slide-01.png",
+    "week1/dec13-slide-02.png",
+    "week1/dec13-slide-03.png",
+    "week1/dec13-slide-04.png",
+    "week1/dec13-slide-05.png",
+    "week1/dec13-slide-06.png",
+    "week1/dec13-slide-07.png",
+    "week1/dec13-slide-08.png",
+    "week1/dec13-slide-09.png",
+    "week1/dec13-slide-10.png"
+   ],
+   "alts": [
+    "8 link pages. Which one is you? Demo pages for made-up businesses, each built from a ContentLinks template.",
+    "Demo page 1 of 8: Taffy + Tint, Salon template with Candy theme (free). A bubblegum pink link page for Taffy + Tint, a nail and brow studio in Austin, with a pink nail avatar, a Book button, a carousel of nail art with prices and a berry to grape brows card.",
+    "Demo page 2 of 8: Koel Static, Creator Pro template with Neon theme (premium). A dark neon link page for Koel Static, a synth-pop artist from Mumbai, with a stage-light header, the new single, a vinyl LP for sale and Spotify and Apple Music links.",
+    "Demo page 3 of 8: Trattoria Pioggerella, Restaurant template with Gazette theme (free). A cream newspaper style link page for a made-up Portland pasta trattoria, with a forkful of fresh tagliatelle, a red reserve button and photo cards of tonight's pasta with prices.",
+    "Demo page 4 of 8: Sorrel & Plum, Florist template with Peach Sky theme (premium). A Brooklyn florist link page with a close-up coral peony header fading into a peach sky wallpaper, a dark serif name, a first-order discount code and two bouquet cards with prices and Buy buttons.",
+    "Demo page 5 of 8: Maren Tolliver, Creative Grid template with Poster theme (free). A photographer's link page in bold yellow with a big yellow name on a black card, a red hills feature photo, print and booking tiles and a row of desert photos.",
+    "Demo page 6 of 8: Casa Laterita, Boutique Hotel template with Atelier theme (premium). Phone screenshot of a boutique hotel link page with a white courtyard pool header, amenity tags and two room cards priced per night in rupees.",
+    "Demo page 7 of 8: Speckle & Spin, Link Hub template with Midnight theme (free). A dark link in bio page for a made-up Bengaluru pottery studio, with a photo card for a new speckled mug drop marked NEW, a sky blue shop button and a photo card for a Saturday wheel class showing a teacher guiding a child's hands on the wheel.",
+    "Demo page 8 of 8: Wren Halvorsen, Fitness Coach template with Lavender theme (premium). A lilac link-in-bio page for a made-up San Diego strength coach, with an orange kettlebell header, a violet heading and two coaching plan cards with prices.",
+    "4 free, 4 Premium. Pick a template, make it yours. Preview any template live, then build your link page free at contentanchor.com."
+   ],
+   "caption": "8 made-up businesses. 8 link pages. Every one built from a ContentLinks template.\n\nA nail studio, a synth-pop artist, a trattoria, a florist, a photographer, a boutique hotel, a pottery studio and a strength coach.\n\n4 use free templates and 4 use Premium ones. Which one would you pick for your page?\n\nPreview any template live, then build yours free at contentanchor.com (link in bio).\n\n#linkinbio #smallbusiness #websitedesign #contentcreator #branding"
+  }
+ ],
+ "youtube": [
+  {
+   "date": "2026-12-08",
+   "assets": "video/reel-dec08-linkpage.mp4",
+   "title": "Your link in bio looks like everyone else's #shorts",
+   "description": "Same links, bento layout. Build a free link page with ContentLinks: https://contentanchor.com"
+  },
+  {
+   "date": "2026-12-10",
+   "assets": "video/reel-dec10-compressor.mp4",
+   "title": "Compress a 200 MB video without uploading it #shorts",
+   "description": "Free Video Compressor that runs in your browser. Your file never leaves your device: https://contentanchor.com"
+  }
+ ],
+ "pinterest": [
+  {
+   "date": "2026-12-09",
+   "week": "week1",
+   "showcase": "showcase/2026-12-08-salon-candy",
+   "image": "week1/pin-dec09-salon-candy.png",
+   "title": "Free Link in Bio Template for Nail and Brow Salons",
+   "text": "A pink link in bio page for a nail and brow studio: a nail art carousel with prices, a Book button, WhatsApp and call buttons, and opening hours that show when you're open. Built with the free Salon template and Candy theme in ContentLinks.\n\nDemo page for a made-up business. Tap to see it live, then build your own link page at contentanchor.com",
+   "link": "https://contentanchor.com/demo-taffy-and-tint",
+   "alt": "Pin showing a demo Salon template link page: A bubblegum pink link page for Taffy + Tint, a nail and brow studio in Austin, with a pink nail avatar, a Book button, a carousel of nail art with prices and a berry to grape brows card."
+  },
+  {
+   "date": "2026-12-10",
+   "week": "week1",
+   "showcase": "showcase/2026-12-08-creator-pro-neon",
+   "image": "week1/pin-dec10-creator-pro-neon.png",
+   "title": "Link in Bio Template for Musicians: Neon Stage Look",
+   "text": "A dark neon link in bio page for a synth-pop artist: a stage-light header, show dates and tickets, vinyl and merch for sale, and a merch discount code. Built with the Creator Pro template and Neon theme, both Premium in ContentLinks.\n\nDemo page for a made-up business. Tap to see it live, then build your own link page at contentanchor.com",
+   "link": "https://contentanchor.com/demo-koel-static",
+   "alt": "Pin showing a demo Creator Pro template link page: A dark neon link page for Koel Static, a synth-pop artist from Mumbai, with a stage-light header, the new single, a vinyl LP for sale and Spotify and Apple Music links."
+  },
+  {
+   "date": "2026-12-11",
+   "week": "week1",
+   "showcase": "showcase/2026-12-08-restaurant-gazette",
+   "image": "week1/pin-dec11-restaurant-gazette.png",
+   "title": "Free Link in Bio Template for Restaurants",
+   "text": "A newspaper style link in bio page for a pasta trattoria: tonight's plates with prices, a Reserve a table button, and opening hours that show when you're open. Built with the free Restaurant template and Gazette theme in ContentLinks.\n\nDemo page for a made-up business. Tap to see it live, then build your own link page at contentanchor.com",
+   "link": "https://contentanchor.com/demo-pioggerella",
+   "alt": "Pin showing a demo Restaurant template link page: A cream newspaper style link page for a made-up Portland pasta trattoria, with a forkful of fresh tagliatelle, a red reserve button and photo cards of tonight's pasta with prices."
+  },
+  {
+   "date": "2026-12-12",
+   "week": "week1",
+   "showcase": "showcase/2026-12-08-florist-peach-sky",
+   "image": "week1/pin-dec12-florist-peach-sky.png",
+   "title": "Link in Bio Template for Florists: Peony and Peach",
+   "text": "A soft peach link in bio page for a flower studio: a peony photo header, bouquets with prices and Buy buttons, a first-order discount code and a delivery days note. Built with the Florist template and Peach Sky theme, both Premium in ContentLinks.\n\nDemo page for a made-up business. Tap to see it live, then build your own link page at contentanchor.com",
+   "link": "https://contentanchor.com/demo-sorrel-plum",
+   "alt": "Pin showing a demo Florist template link page: A Brooklyn florist link page with a close-up coral peony header fading into a peach sky wallpaper, a dark serif name, a first-order discount code and two bouquet cards with prices and Buy buttons."
+  },
+  {
+   "date": "2026-12-13",
+   "week": "week1",
+   "showcase": "showcase/2026-12-08-creative-grid-poster",
+   "image": "week1/pin-dec13-creative-grid-poster.png",
+   "title": "Free Link in Bio Template for Photographers",
+   "text": "A bold yellow link in bio page for a photographer: a three-column photo grid, a swipeable photo series, and links for prints and bookings. Built with the free Creative Grid template and Poster theme in ContentLinks.\n\nDemo page for a made-up business. Tap to see it live, then build your own link page at contentanchor.com",
+   "link": "https://contentanchor.com/demo-maren-tolliver",
+   "alt": "Pin showing a demo Creative Grid template link page: A photographer's link page in bold yellow with a big yellow name on a black card, a red hills feature photo, print and booking tiles and a row of desert photos."
+  }
+ ]
 }
