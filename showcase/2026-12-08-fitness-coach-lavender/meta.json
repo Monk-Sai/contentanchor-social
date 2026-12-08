@@ -16,7 +16,12 @@
   "alt": "A lilac link-in-bio page for a made-up San Diego strength coach, with an orange kettlebell header, a violet heading and two coaching plan cards with prices.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": null,
+    "pinterest": {
+      "date": "2026-12-16",
+      "buffer_post_id": "6b17bf0a6c663397ef2d5158",
+      "asset": "week2/pin-dec16-fitness-coach-lavender.png",
+      "board": "Link in bio templates"
+    },
     "instagram": {
       "date": "2026-12-13",
       "buffer_post_id": "6b17bd616b08eb5005fd377e",

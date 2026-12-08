@@ -16,7 +16,12 @@
   "alt": "A photographer's link page in bold yellow with a big yellow name on a black card, a red hills feature photo, print and booking tiles and a row of desert photos.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": null,
+    "pinterest": {
+      "date": "2026-12-13",
+      "buffer_post_id": "6b17bf085ad44baf0b335a07",
+      "asset": "week1/pin-dec13-creative-grid-poster.png",
+      "board": "Link in bio templates"
+    },
     "instagram": {
       "date": "2026-12-13",
       "buffer_post_id": "6b17bd616b08eb5005fd377e",

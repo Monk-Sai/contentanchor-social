@@ -16,7 +16,12 @@
   "alt": "A cream newspaper style link page for a made-up Portland pasta trattoria, with a forkful of fresh tagliatelle, a red reserve button and photo cards of tonight's pasta with prices.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": null,
+    "pinterest": {
+      "date": "2026-12-11",
+      "buffer_post_id": "6b17bf076c663397ef2d5049",
+      "asset": "week1/pin-dec11-restaurant-gazette.png",
+      "board": "Link in bio templates"
+    },
     "instagram": {
       "date": "2026-12-13",
       "buffer_post_id": "6b17bd616b08eb5005fd377e",

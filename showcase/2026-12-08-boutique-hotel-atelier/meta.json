@@ -17,7 +17,12 @@
   "alt": "Phone screenshot of a boutique hotel link page with a white courtyard pool header, amenity tags and two room cards priced per night in rupees.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": null,
+    "pinterest": {
+      "date": "2026-12-14",
+      "buffer_post_id": "6b17bf092e4578a5403a4395",
+      "asset": "week2/pin-dec14-boutique-hotel-atelier.png",
+      "board": "Link in bio templates"
+    },
     "instagram": {
       "date": "2026-12-13",
       "buffer_post_id": "6b17bd616b08eb5005fd377e",

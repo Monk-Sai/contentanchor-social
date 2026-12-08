@@ -17,7 +17,12 @@
   "alt": "A Brooklyn florist link page with a close-up coral peony header fading into a peach sky wallpaper, a dark serif name, a first-order discount code and two bouquet cards with prices and Buy buttons.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": null,
+    "pinterest": {
+      "date": "2026-12-12",
+      "buffer_post_id": "6b17bf079f970713727cf6f0",
+      "asset": "week1/pin-dec12-florist-peach-sky.png",
+      "board": "Link in bio templates"
+    },
     "instagram": {
       "date": "2026-12-13",
       "buffer_post_id": "6b17bd616b08eb5005fd377e",

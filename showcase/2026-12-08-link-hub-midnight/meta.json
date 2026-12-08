@@ -16,7 +16,12 @@
   "alt": "A dark link in bio page for a made-up Bengaluru pottery studio, with a photo card for a new speckled mug drop marked NEW, a sky blue shop button and a photo card for a Saturday wheel class showing a teacher guiding a child's hands on the wheel.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": null,
+    "pinterest": {
+      "date": "2026-12-15",
+      "buffer_post_id": "6b17bf099f970713727cf7af",
+      "asset": "week2/pin-dec15-link-hub-midnight.png",
+      "board": "Link in bio templates"
+    },
     "instagram": {
       "date": "2026-12-13",
       "buffer_post_id": "6b17bd616b08eb5005fd377e",

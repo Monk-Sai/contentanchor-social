@@ -16,7 +16,12 @@
   "alt": "A bubblegum pink link page for Taffy + Tint, a nail and brow studio in Austin, with a pink nail avatar, a Book button, a carousel of nail art with prices and a berry to grape brows card.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": null,
+    "pinterest": {
+      "date": "2026-12-09",
+      "buffer_post_id": "6b17beeb6c663397ef2d4030",
+      "asset": "week1/pin-dec09-salon-candy.png",
+      "board": "Link in bio templates"
+    },
     "instagram": {
       "date": "2026-12-13",
       "buffer_post_id": "6b17bd616b08eb5005fd377e",

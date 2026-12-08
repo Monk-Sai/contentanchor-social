@@ -17,7 +17,12 @@
   "alt": "A dark neon link page for Koel Static, a synth-pop artist from Mumbai, with a stage-light header, the new single, a vinyl LP for sale and Spotify and Apple Music links.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": null,
+    "pinterest": {
+      "date": "2026-12-10",
+      "buffer_post_id": "6b17bf069f970713727cf6a0",
+      "asset": "week1/pin-dec10-creator-pro-neon.png",
+      "board": "Link in bio templates"
+    },
     "instagram": {
       "date": "2026-12-13",
       "buffer_post_id": "6b17bd616b08eb5005fd377e",
