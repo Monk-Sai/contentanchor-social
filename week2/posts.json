@@ -1,4 +1,139 @@
 {
+ "x": [
+  {
+   "date": "2026-12-14",
+   "needs_input": true,
+   "why": "needs your real cold email numbers and lessons",
+   "text": "I emailed [N] brands that use Linktree and offered to rebuild their link page.\n\n[N] replied.\n[N] said yes.\n\nWhat I learned:\n→ [lesson 1]\n→ [lesson 2]\n→ [lesson 3]"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "One SEO fix most creator sites miss:\n\nEvery page has the same title tag. Usually just your name.\n\nGive each page its own title: what the page is first, then who you are.\n\n\"Free preset pack | Your Name\" beats \"Your Name\" on every page."
+  },
+  {
+   "date": "2026-12-16",
+   "text": "I'll build your link page for free.\n\nReply with your handle. I'll pick 5 replies and rebuild their link in bio page with ContentLinks.\n\nNo catch. I want to see what real creators need."
+  },
+  {
+   "date": "2026-12-17",
+   "thread": [
+    "Font size is a readability problem, not a ranking factor.\n\nA quick thread for anyone tweaking CSS for SEO:",
+    "Google's John Mueller was asked if huge heading fonts could be \"overdoing it\".\n\nHis answer: \"I can't imagine that it would matter for SEO. Test it with your users instead.\"",
+    "Lighthouse used to flag small text in its SEO audit: a page failed when 40% or more of its text was under 12px.\n\nThat audit was removed in Lighthouse 13.",
+    "So size text for readers, not rankings.\n\nBig H1s won't rank you higher. Small body text won't sink you.\n\nBut readers who have to squint leave."
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Founders who got people to pay after a free plan: what actually moved the needle?\n\nPricing page? Onboarding? One paid feature people couldn't live without?\n\nBuilding a free plan plus Premium for ContentAnchor. Learning out loud."
+  },
+  {
+   "date": "2026-12-19",
+   "needs_input": true,
+   "why": "needs what you really shipped this week",
+   "text": "What I shipped this week:\n\n→ [thing 1]\n→ [thing 2]\n→ [thing 3]\n\nWhat did you ship?"
+  },
+  {
+   "date": "2026-12-20",
+   "text": "Things nobody tells you about building alone:\n\nYou're also the marketer, the support desk and the QA team.\n\nNobody tells you when it's good enough to ship.\n\nSome weeks the progress is invisible.\n\nShipping anyway is the whole job."
+  }
+ ],
+ "instagram": [
+  {
+   "date": "2026-12-14",
+   "type": "carousel",
+   "assets": [
+    "week2/dec14-slide-01.png",
+    "week2/dec14-slide-02.png",
+    "week2/dec14-slide-03.png",
+    "week2/dec14-slide-04.png",
+    "week2/dec14-slide-05.png",
+    "week2/dec14-slide-06.png"
+   ],
+   "alts": [
+    "Picking a free link in bio tool? Check these 4 things. Save this before you sign up anywhere.",
+    "1. Free means free forever. Not a 7-day trial. Free trial crossed out, free forever plan highlighted.",
+    "2. You can see what gets clicked. Move the winners up, drop the links nobody taps.",
+    "3. It looks like you. Your colours, photos and fonts, more than one layout. Same buttons as everyone crossed out, your brand and your layout highlighted.",
+    "4. It's quick to update. Change the top link from your phone in a minute.",
+    "Check ours against this list. ContentLinks: bento-style link pages, free forever. contentanchor.com"
+   ],
+   "caption": "Picking a free link in bio tool? Check these 4 things before you build.\n\n1. Free forever, not a trial\n2. Click stats, so you know what works\n3. A look that's yours\n4. Quick to update from your phone\n\nSave this, and send it to a creator who's choosing one.\n\nContentLinks is our free, bento-style link page builder. Check it against the list at contentanchor.com (link in bio).\n\n#linkinbio #contentcreator #creatortips #smallbusiness #instagramtips"
+  },
+  {
+   "date": "2026-12-15",
+   "type": "reel",
+   "assets": "week2/reel-dec15-link-mistakes.mp4",
+   "caption": "3 link page mistakes that cost you clicks:\n\n1. Too many links. Keep 5, best one first.\n2. Vague buttons. Say what happens on tap.\n3. Your newest thing at the bottom. Move it to the top.\n\nSave this for your next bio refresh.\n\nBuild a free link page at contentanchor.com\n\n#linkinbio #contentcreator #creatortips #instagramtips #personalbranding"
+  },
+  {
+   "date": "2026-12-17",
+   "type": "reel",
+   "assets": "week2/reel-dec17-qr-code.mp4",
+   "caption": "Need a QR code for your shop counter, menu or event?\n\nPaste your link. Get your code. Print it.\n\nFree QR Code Maker at contentanchor.com\n\n#qrcode #smallbusiness #shopowner #freetools #smallbusinesstips"
+  },
+  {
+   "date": "2026-12-19",
+   "type": "carousel",
+   "needs_input": true,
+   "why": "uses the real link pages you rebuild from the 16 Dec offer; needs their before and after screenshots and their OK to be shown",
+   "draft_spec": {
+    "slides": [
+     {
+      "kind": "cover",
+      "theme": "dark",
+      "kicker": "Free link page rebuilds",
+      "title": "We rebuilt 3 link pages. <span class='accent'>Before and after.</span>",
+      "sub": "Swipe to see what changed."
+     },
+     {
+      "kind": "point",
+      "theme": "light",
+      "num": "1",
+      "title": "[@handle 1]",
+      "sub": "[What changed: e.g. cut to 5 links, newest drop on top]"
+     },
+     {
+      "kind": "point",
+      "theme": "dark",
+      "num": "2",
+      "title": "[@handle 2]",
+      "sub": "[What changed]"
+     },
+     {
+      "kind": "point",
+      "theme": "light",
+      "num": "3",
+      "title": "[@handle 3]",
+      "sub": "[What changed]"
+     },
+     {
+      "kind": "cta",
+      "theme": "dark",
+      "kicker": "Want yours rebuilt?",
+      "title": "Build a link page that <span class='accent'>looks like you.</span>",
+      "sub": "Free forever.",
+      "cta": "contentanchor.com"
+     }
+    ]
+   },
+   "caption": "We rebuilt 3 link pages for free this week. Here's the before and after.\n\n[1 line per page on what changed]\n\nThanks to [@handle 1], [@handle 2] and [@handle 3] for letting us share them.\n\nBuild yours free at contentanchor.com (link in bio).\n\n#linkinbio #contentcreator #creatortips #smallbusiness #branding"
+  }
+ ],
+ "youtube": [
+  {
+   "date": "2026-12-15",
+   "assets": "week2/reel-dec15-link-mistakes.mp4",
+   "title": "3 link in bio mistakes that kill clicks #shorts",
+   "description": "Too many links, vague buttons, and your newest thing buried at the bottom. Fix all 3, then build a free link page with ContentLinks: https://contentanchor.com"
+  },
+  {
+   "date": "2026-12-17",
+   "assets": "week2/reel-dec17-qr-code.mp4",
+   "title": "Make a QR code for your shop counter in 10 seconds #shorts",
+   "description": "Paste your link, get a QR code, print it for your counter, menu or event. Free QR Code Maker: https://contentanchor.com"
+  }
+ ],
  "pinterest": [
   {
    "date": "2026-12-14",
