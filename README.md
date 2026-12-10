@@ -27,3 +27,49 @@ Raw link pattern: `https://raw.githubusercontent.com/Monk-Sai/contentanchor-soci
 - Instagram @contentanchor channel `6b12fd1e8541f09ecb46b4bb`: posts at 18:30 IST. Carousels are `type: post`, videos `type: reel` with `shouldShareToFeed: true`.
 - YouTube "Content Anchor" channel `6b12fdb88541f09ecb46b9ee`: Shorts at 19:00 IST, `type: short`, `categoryId: 26`, `madeForKids: false`, title ends with `#shorts`.
 - Free plan: at most 10 scheduled posts per channel at a time.
+
+## Two posts a day (from week of 21 Dec 2026)
+
+Instagram, YouTube and Pinterest each get 2 posts a day (42 a week). Plan and reasoning: the Claude Doc "ContentLinks social plan: competitor analysis and 2 posts a day" (https://claude.ai/artifact/L7Z951Ra31Vj8iWyNYYGCx).
+
+Daily slots (IST), all cut from one carousel and one video made each day:
+
+| Platform | Time | Post | Made from |
+| --- | --- | --- | --- |
+| Pinterest | 08:30 | Template pin | `scripts/showcase.py pin` from an unposted showcase folder; if none, `scripts/tip_pin.py` with the day's carousel title |
+| Instagram | 12:30 | Carousel, 6 to 10 slides | `scripts/carousel.py` |
+| YouTube | 13:00 | Short | `scripts/slideshow.py` from the day's carousel slides |
+| Instagram | 18:30 | Reel, 12 to 20 s | `scripts/video_render.py` |
+| YouTube | 19:00 | Short | same video as the Reel |
+| Pinterest | 21:30 | Tip pin, 1000x1500 | `scripts/tip_pin.py` with the carousel's key points |
+
+Weekly themes: Mon Fix my bio, Tue Free tool demo, Wed Bento layout of the week, Thu Creator tips, Fri Small business use case, Sat Checklist to save, Sun Demo page roundup.
+
+New scripts:
+- `python3 scripts/slideshow.py out.mp4 "Hook text" slide1.png slide2.png ... --per 2.4` (add `--frames 1,5,15` to save stills to a folder first). Total length must land between 15 and 25 s.
+- `python3 scripts/tip_pin.py spec.json out.png --theme light|dark` with spec `{"kicker", "title", "points": [2 to 5 lines], "cta"}`.
+
+### Queue file: `weekN/queue.json`
+
+The makers write every finished post here; the daily queuer reads it and schedules posts 2 days ahead in Buffer (the free plan holds at most 10 scheduled posts per channel, so a week can no longer be queued at once).
+
+```json
+[
+  {
+    "id": "dec21-ig-carousel",
+    "date": "2026-12-21", "time": "12:30", "platform": "instagram",
+    "channel_id": "6b12fd1e8541f09ecb46b4bb",
+    "text": "caption, or the YouTube description, or the pin description",
+    "assets": [{"type": "image", "path": "week3/dec21-slide-01.png", "alt": "alt text"}],
+    "metadata": {"instagram": {"type": "post", "shouldShareToFeed": true}},
+    "calendar_hook": "the Hook / topic text of its calendar row",
+    "showcase": null,
+    "status": "made",
+    "buffer_post_id": null
+  }
+]
+```
+
+- `status`: `made` (ready), `needs_sai` (has [placeholders]; never queued), `queued` (in Buffer), `failed`.
+- `metadata` is exactly what Buffer's create_post takes for that platform (YouTube: type short, title ending #shorts, categoryId 26, madeForKids false, privacy public; Pinterest: title, url, boardServiceId of "Link in bio templates").
+- Asset paths are repo paths; the queuer turns them into raw URLs and checks each returns HTTP 200.
