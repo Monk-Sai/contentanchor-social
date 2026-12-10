@@ -142,6 +142,54 @@ Use the build date, lowercase, words joined with hyphens. For example: `showcase
 - [ ] No template + theme pair is repeated.
 - [ ] Nothing outside the new showcase folders changed (`git status`).
 
+### 9. Weekly content kit (from 21 Dec 2026)
+
+From 21 Dec the autopilot posts 2 times a day on Instagram, YouTube and Pinterest. Competitor research (Linktree, Stan, Beacons, Later) showed two things: the product itself is the best visual (Later uses its own interface as the main image), and nobody in link in bio works Pinterest seriously. The autopilot can make text slides and tip pins on its own, but it can't open the app. Everything that shows the real product has to come from here.
+
+Each week, push one batch made of the kinds below. Every folder still follows sections 2 to 8: demo account only, fictional content, public page screenshots, no dashboard, no account email.
+
+| Kind | How many a week | Files | Used for |
+| --- | --- | --- | --- |
+| `page` (as today) | 7 | `phone.png`, `full.png` (now required), `meta.json` | The daily 08:30 Pinterest template pin; Sunday's Instagram roundup; scroll-through Reels from `full.png` |
+| `before_after` | 1 | `before.png`, `phone.png` (after), `meta.json` | Monday "Fix my bio": Instagram carousel, Reel and Pinterest pin |
+| `variants` | 1 | `variants/<theme>.png` (3 to 5 themes, same page and content), `meta.json` | Wednesday "Bento layout of the week" and "same builder, N looks" carousels |
+| `blocks` | 1 | `blocks/<block>.png` (4 to 6 close-ups), `meta.json` | Wednesday and Friday carousels that explain one block (product, booking button, countdown, discount, contact form) |
+| `editor` | 1 | `editor.mp4`, `meta.json` | Tuesday Reel and Short: building a page in the editor |
+
+**Niches.** Pins go to keyword-named Pinterest boards, so pick niches people search for. Mix the two groups about half and half across the week:
+
+- Small business (board "Link in Bio Ideas for Small Business"): salon, barber, nail studio, cafe, bakery, restaurant, florist, boutique, yoga studio, personal trainer, realtor, wedding photographer, tutor, dentist or clinic front desk.
+- Creators (board "Link in Bio Tips for Creators"): podcaster, YouTuber, musician, illustrator, travel creator, food blogger, fitness creator, newsletter writer, game streamer, author.
+
+**What makes them work.** These rules come from the research:
+
+- Light, editorial, photo-led pages do better on Pinterest than heavy brand colours. Most viral pins (about 96%) did not use the brand's palette. Make at least half the pages light.
+- Make each page look like a real small business someone would want to copy: real-looking photos, prices, opening hours, a clear first button. Show what the free plan can do as often as Premium.
+- One clear "hero" block at the top, with the thing the business wants tapped this week.
+- Variety beats polish on repeat: don't reuse a template + theme pair (section 3), and don't repeat a niche within 2 weeks.
+
+**Specs for the new kinds:**
+
+- `before.png`: a plain, honest "before" link page for the same fictional business. Use a stack of 8 to 12 grey buttons with vague labels ("Click here", "Link", "Shop"), built as a neutral HTML mock at 430 x 932, scale 3. Never use a screenshot or the logo of any real competitor's product. `phone.png` is the ContentLinks page that fixes it: the same business, fewer and clearer links, newest thing on top.
+- `variants/<theme>.png`: the same page and content in 3 to 5 different themes, each 1290 x 2796. Name each file after its theme, for example `variants/midnight.png`. List the themes in meta.json `variants` with each theme's tier.
+- `blocks/<block>.png`: a tight crop of one block on the public page, at 3x, with about 40 px of the page around it. List each in meta.json `blocks` as {"file", "block", "what_it_does"}; `what_it_does` must be true of that block.
+- `editor.mp4`: a 15 to 30 s screen recording of building or editing the page in the editor, 1080 x 1920 (crop to the canvas if needed), 30 fps, no audio needed. Before recording, check that no account email, name, billing info or real data is visible anywhere on screen. Slow, clean mouse moves; show one change landing (add a block, switch a theme).
+- `full.png`: now required for every `page`, at most 8000 px tall.
+
+**meta.json additions** (all optional except `kind`):
+
+```json
+{
+  "kind": "page | before_after | variants | blocks | editor",
+  "board": "Link in Bio Ideas for Small Business",
+  "variants": [{"file": "variants/midnight.png", "theme": "Midnight", "tier": "free"}],
+  "blocks": [{"file": "blocks/booking.png", "block": "Booking button", "what_it_does": "Opens the booking link"}],
+  "editor_steps": ["Add a product block", "Switch theme to Peach Sky"]
+}
+```
+
+Keep every other field from section 6 (`template`, `theme`, `tier`, `niche`, `page_name`, `fictional`, `template_url`, `demo_url`, `features`, `alt`, `built_by`, `posted`). For `variants`, `tier` is "free" only if every variant is free.
+
 ---
 
 ## For the publisher (social autopilot)
@@ -153,6 +201,7 @@ Each weekly run:
 3. **Instagram**: groups 3 to 6 folders into a carousel ("One link page, 4 looks"), or uses `full.png` for a scroll-through Reel. Follows the brand rules in the main README.
 4. Saves the rendered pins and posts in that week's `weekN/` folder, and writes the date and Buffer post id into `posted` in `meta.json`.
 5. Never deletes or renames anything in `showcase/`.
+6. Uses the weekly content kit (section 9) by `kind`: `before_after` for Monday "Fix my bio" (before slide, after slide, a Reel that wipes from before to after, and a pin), `editor.mp4` for Tuesday's Reel and Short (add a hook at the top and the 1.5 s end card), `variants` and `blocks` for Wednesday and Friday carousels, `page` folders for the daily 08:30 template pin and Sunday's roundup. Each pin goes to the folder's `board` if that board exists in Buffer, otherwise "Link in bio templates".
 
 Captions and pins describe these as demo or example pages, never as customers. They only claim the features listed in `features`, and they don't state template counts or prices unless Sai has confirmed them.
 
@@ -161,15 +210,27 @@ Captions and pins describe these as demo or example pages, never as customers. T
 ## Ready-to-paste prompt for Claude Code
 
 ```
-Build a batch of demo ContentLinks pages for our social showcase.
+Build this week's social content kit for ContentLinks.
 
 1. Clone https://github.com/Monk-Sai/contentanchor-social to ../contentanchor-social
-   (or git pull if it's already there) and read showcase/README.md. Follow it exactly.
-2. Using the demo account, build 8 demo link pages: about half free templates,
-   half premium, each with a different theme, all with fictional content.
-   Make them genuinely beautiful.
-3. Screenshot each public page as the README specifies, and write its meta.json.
-4. Commit only the new showcase folders to contentanchor-social and push to main.
+   (or git pull if it's already there) and read showcase/README.md, especially
+   section 9 "Weekly content kit". Follow it exactly.
+2. Using the demo account only, make one weekly kit, all fictional content:
+   - 7 demo pages (kind "page"), about half small business and half creator niches,
+     about half free and half Premium, at least half with light themes,
+     each with phone.png and full.png
+   - 1 before/after pair (kind "before_after")
+   - 1 page shown in 3 to 5 themes (kind "variants")
+   - 1 set of 4 to 6 block close-ups (kind "blocks")
+   - 1 editor screen recording, 15 to 30 s (kind "editor")
+   Make them genuinely beautiful: these pages are the ad.
+3. Write each folder's meta.json, including "kind" and "board".
+4. Run the checklist in section 8 for every folder. Before committing the
+   editor recording, watch it once to confirm no account email, name or billing
+   info is visible.
+5. Commit only the new showcase folders to contentanchor-social and push to main.
    Never commit screenshots to this app repo.
-5. Tell me which pages you made, with their demo URLs, and anything you weren't sure about.
+6. Tell me what you made, with demo URLs, and anything you weren't sure about.
 ```
+
+Run it once a week, ideally by Tuesday, so Wednesday's and Saturday's maker runs have fresh material.
