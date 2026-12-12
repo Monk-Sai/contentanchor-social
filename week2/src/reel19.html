@@ -1,0 +1,55 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;font-family:'DM Sans',sans-serif;background:#14132B;color:#fff}
+.hook{position:absolute;left:80px;right:150px;top:95px;text-align:center;font-family:'Poppins',sans-serif;font-weight:700;font-size:80px;line-height:1.05;letter-spacing:-1.5px}
+.accent{color:#FF6B2C}
+.ticks{position:absolute;left:80px;right:150px;top:300px;display:flex;justify-content:center;gap:22px}
+.tk{width:62px;height:62px;border-radius:31px;border:4px solid #6d6b94;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:700;color:#a9a7c8}
+.tk.on{background:#1fb68a;border-color:#1fb68a;color:#fff}
+.q{position:absolute;left:80px;right:150px;top:395px;text-align:center}
+.q span{display:inline-block;background:#FF6B2C;color:#fff;font-family:'Poppins',sans-serif;font-weight:700;font-size:46px;padding:18px 32px;border-radius:24px}
+.phone{position:absolute;left:215px;top:520px;width:600px;height:1020px;border-radius:64px;background:#FFF6EE;border:10px solid #000;overflow:hidden;padding:44px 36px;box-shadow:0 40px 120px rgba(0,0,0,.5)}
+.av{width:96px;height:96px;border-radius:48px;background:linear-gradient(135deg,#ffb38a,#FF6B2C);margin:0 auto 18px}
+.nm{color:#14132B;text-align:center;font-weight:700;font-size:36px;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tile{position:relative;border-radius:26px;padding:26px;color:#fff;font-weight:700;font-size:34px;line-height:1.15;display:flex;align-items:flex-end;min-height:200px}
+.t1{grid-column:span 2;min-height:230px;background:linear-gradient(135deg,#7b5cff,#a48bff)}
+.t2{background:#14132B}.t3{background:#1fb68a}.t4{background:#25a35a}.t5{background:#ffcc33;color:#14132B}
+.flag{position:absolute;inset:-5px;border:6px solid #ff3b3b;border-radius:30px}
+.badge{position:absolute;top:16px;right:16px;font-size:22px;font-weight:700;padding:8px 14px;border-radius:999px}
+.bad{background:#ff3b3b;color:#fff}.ok{background:#fff;color:#1a8a5a}
+.end{position:absolute;inset:0;background:#FF6B2C;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px}
+.end .big{font-family:'Poppins',sans-serif;font-size:84px;font-weight:700;letter-spacing:-1px;text-align:center;line-height:1.05}
+.end .url{font-size:46px;font-weight:700;background:#14132B;padding:22px 40px;border-radius:24px;margin-top:30px}
+</style></head><body><div id="st"></div>
+<script>
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const out=x=>1-Math.pow(1-clamp(x),3);
+const C=[{t:1.8,q:"Top link = this week's thing?"},{t:4.8,q:"Anything expired?"},{t:7.8,q:"Buttons say what happens?"},{t:10.8,q:"Contact still works?"}];
+window.render=function(t){
+  const st=document.getElementById('st');
+  if(t>=14.6){const k=out((t-14.6)/0.35);st.innerHTML=`<div class="end" style="opacity:${k}"><div class="big">Save it.<br>Do it every Monday.</div><div class="url">contentanchor.com</div></div>`;return;}
+  const a=out(t/0.5);
+  let ci=-1; C.forEach((c,i)=>{if(t>=c.t)ci=i});
+  const lt=ci>=0?t-C[ci].t:0;
+  const fixed=i=>ci>i||(ci===i&&lt>=1.5);
+  const flagged=i=>ci===i&&lt>=0.4&&lt<1.5;
+  const ticks=C.map((c,i)=>`<div class="tk ${fixed(i)&&(ci>i||lt>=2.0)?'on':''}">${fixed(i)&&(ci>i||lt>=2.0)?'✓':i+1}</div>`).join('');
+  let q='';
+  if(ci>=0&&t<14.0){const k=out(lt/0.3);q=`<div class="q" style="opacity:${k};transform:translateY(${(1-k)*20}px)"><span>${C[ci].q}</span></div>`;}
+  if(t>=14.0){const k=out((t-14)/0.3);q=`<div class="q" style="opacity:${k}"><span style="background:#1fb68a">All 4 checked. 30 seconds.</span></div>`;}
+  const f=(i)=>flagged(i)?'<div class="flag"></div>':'';
+  const t1=fixed(0)?'New: holiday gift cards &rarr;':'Autumn sale &rarr;';
+  const t3=fixed(1)?'Next workshop: January':'Workshop, 30 Nov';
+  const b3=flagged(1)?'<div class="badge bad">Ended</div>':'';
+  const t2=fixed(2)?'Shop the candles':'Link';
+  const b4=fixed(3)?'<div class="badge ok">Tested ✓</div>':'';
+  const b1=flagged(0)?'<div class="badge bad">Old</div>':'';
+  st.innerHTML=`<div class="hook" style="opacity:${a};transform:translateY(${(1-a)*30}px)">The 30-second<br><span class="accent">link page check</span></div>
+  <div class="ticks" style="opacity:${a}">${ticks}</div>${q}
+  <div class="phone"><div class="av"></div><div class="nm">@yourshop</div><div class="grid">
+  <div class="tile t1">${f(0)}${b1}${t1}</div><div class="tile t2">${f(2)}${t2}</div><div class="tile t3">${f(1)}${b3}${t3}</div>
+  <div class="tile t4">${f(3)}${b4}WhatsApp us</div><div class="tile t5">Newsletter</div></div></div>`;
+};
+window.render(0);
+</script></body></html>

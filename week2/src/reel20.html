@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;font-family:'DM Sans',sans-serif;background:#14132B;color:#fff}
+.hook{position:absolute;left:80px;right:150px;top:95px;text-align:center;font-family:'Poppins',sans-serif;font-weight:700;font-size:78px;line-height:1.05;letter-spacing:-1.5px}
+.accent{color:#FF6B2C}
+.label{position:absolute;left:80px;right:150px;top:272px;text-align:center;font-size:30px;font-weight:600;color:#C9C7DA}
+.q{position:absolute;left:80px;right:150px;top:345px;text-align:center}
+.q span{display:inline-block;background:#FF6B2C;color:#fff;font-family:'Poppins',sans-serif;font-weight:700;font-size:44px;padding:18px 32px;border-radius:24px}
+.phone{position:absolute;left:215px;top:470px;width:600px;height:1080px;border-radius:64px;border:10px solid #000;overflow:hidden;background:#000;box-shadow:0 40px 120px rgba(0,0,0,.5)}
+.phone img{position:absolute;left:0;width:580px}
+.end{position:absolute;inset:0;background:#FF6B2C;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px}
+.end .big{font-family:'Poppins',sans-serif;font-size:88px;font-weight:700;letter-spacing:-1px;text-align:center;line-height:1.05}
+.end .small{font-size:44px;font-weight:600}
+.end .url{font-size:46px;font-weight:700;background:#14132B;padding:22px 40px;border-radius:24px;margin-top:30px}
+</style></head><body><div id="st"></div>
+<script>
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const out=x=>1-Math.pow(1-clamp(x),3);
+const io=x=>{x=clamp(x);return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2};
+const P=[["restaurant-gazette","Restaurant · Gazette · Free"],["creator-pro-neon","Musician · Neon · Premium"],["florist-peach-sky","Florist · Peach Sky · Premium"],["link-hub-midnight","Maker · Midnight · Free"],["boutique-hotel-atelier","Hotel · Atelier · Premium"]];
+const T0=0.6, D=2.6;
+window.render=function(t){
+  const st=document.getElementById('st');
+  if(t>=T0+P.length*D){const k=out((t-(T0+P.length*D))/0.35);st.innerHTML=`<div class="end" style="opacity:${k}"><div class="big">Same builder.<br>Your look.</div><div class="small">Bento-style link pages, free forever</div><div class="url">contentanchor.com</div></div>`;return;}
+  const a=out(t/0.5);
+  const i=clamp(Math.floor((t-T0)/D),0,P.length-1); const lt=Math.max(0,t-T0-i*D);
+  const k=out(lt/0.3);
+  const scroll=io((lt-0.5)/1.9)*900;
+  st.innerHTML=`<div class="hook" style="opacity:${a};transform:translateY(${(1-a)*30}px)">One builder.<br><span class="accent">5 different looks.</span></div>
+  <div class="label" style="opacity:${a}">Demo pages for made-up businesses</div>
+  <div class="q" style="opacity:${t<T0?0:k}"><span>${P[i][1]}</span></div>
+  <div class="phone"><img src="sun-${P[i][0]}.jpg" style="top:${-scroll}px;opacity:${t<T0?a:k};transform:scale(${1.04-0.04*k})"></div>`;
+};
+window.render(0);
+</script></body></html>
