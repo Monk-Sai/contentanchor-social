@@ -632,8 +632,8 @@
     },
     "calendar_hook": "Guess the business from its link page (demo pages)",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null,
+    "status": "queued",
+    "buffer_post_id": "6b205662f889dc38eb80dad1",
     "made_with": "motion-reel"
   },
   {
@@ -659,8 +659,8 @@
     },
     "calendar_hook": "Link page ideas for 8 small businesses",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null,
+    "status": "queued",
+    "buffer_post_id": "6b20567093f8a271d93706f3",
     "made_with": "motion-reel"
   },
   {
@@ -685,8 +685,8 @@
     },
     "calendar_hook": "Steal this link page layout: anatomy of a florist's page",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null,
+    "status": "queued",
+    "buffer_post_id": "6b20567157d19cfb165677b8",
     "made_with": "motion-reel"
   },
   {
@@ -711,8 +711,8 @@
     },
     "calendar_hook": "The 3-second test for your booking button",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null,
+    "status": "queued",
+    "buffer_post_id": "6b20567193f8a271d93706f7",
     "made_with": "motion-reel"
   },
   {
@@ -738,8 +738,8 @@
     },
     "calendar_hook": "Anatomy of a florist's link page (infographic pin)",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null,
+    "status": "queued",
+    "buffer_post_id": "6b2056728e94aac05a3a205d",
     "made_with": "motion-reel"
   }
 ]
