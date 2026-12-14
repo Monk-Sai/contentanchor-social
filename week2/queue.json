@@ -609,5 +609,137 @@
     "showcase": null,
     "status": "made",
     "buffer_post_id": null
+  },
+  {
+    "id": "dec15-ig-motion-guess",
+    "date": "2026-12-15",
+    "time": "12:30",
+    "platform": "instagram",
+    "channel_id": "6b12fd1e8541f09ecb46b4bb",
+    "text": "Guess the business from one close-up. How many did you get?\n\n1. Pasta on a fork\n2. A peony\n3. A spinning record\n4. Script nail art\n\nAll 4 are demo link pages for made-up businesses, built with ContentLinks. Same builder, very different pages.\n\nBuild yours free at contentanchor.com\n\n#linkinbio #smallbusiness #webdesign #instagramtips #contentcreator",
+    "assets": [
+      {
+        "type": "video",
+        "path": "week2/reel-dec15-guess-the-business.mp4",
+        "thumbnail_ms": 12200
+      }
+    ],
+    "metadata": {
+      "instagram": {
+        "type": "reel",
+        "shouldShareToFeed": true
+      }
+    },
+    "calendar_hook": "Guess the business from its link page (demo pages)",
+    "showcase": null,
+    "status": "made",
+    "buffer_post_id": null,
+    "made_with": "motion-reel"
+  },
+  {
+    "id": "dec15-pin-motion-grid",
+    "date": "2026-12-15",
+    "time": "21:30",
+    "platform": "pinterest",
+    "channel_id": "6b1485ce8541f09ecb5ccfab",
+    "text": "Link in bio and one page website ideas for 8 small businesses: a restaurant, florist, musician, nail salon, pottery studio, boutique hotel, photographer and fitness coach. Demo pages for made-up businesses, all built with ContentLinks. Build yours free at contentanchor.com",
+    "assets": [
+      {
+        "type": "image",
+        "path": "week2/pin-dec15-guess-the-business.png",
+        "alt": "Pin titled 8 small businesses, one link page builder, showing a grid of 8 demo link pages: a boutique hotel, a photographer, a musician, a strength coach, a florist, a pottery studio, a restaurant and a nail salon."
+      }
+    ],
+    "metadata": {
+      "pinterest": {
+        "title": "Link Page Ideas for 8 Small Businesses",
+        "url": "https://contentanchor.com/link-in-bio-tool",
+        "boardServiceId": "962785295279754113"
+      }
+    },
+    "calendar_hook": "Link page ideas for 8 small businesses",
+    "showcase": null,
+    "status": "made",
+    "buffer_post_id": null,
+    "made_with": "motion-reel"
+  },
+  {
+    "id": "dec16-ig-motion-anatomy",
+    "date": "2026-12-16",
+    "time": "12:30",
+    "platform": "instagram",
+    "channel_id": "6b12fd1e8541f09ecb46b4bb",
+    "text": "Steal this link page layout. 4 things this florist page gets right:\n\n01 Photo and name up top, so visitors know whose page it is\n02 A reason to tap now: a first-order code\n03 Prices and Buy buttons on every card\n04 Delivery days and cut-off, answered before anyone asks\n\nDemo page for a made-up florist, built with ContentLinks. Save this for your next page refresh.\n\nBuild yours free at contentanchor.com\n\n#linkinbio #smallbusiness #webdesign #floristsofinstagram #bentogrid",
+    "assets": [
+      {
+        "type": "video",
+        "path": "week2/reel-dec16-link-page-anatomy.mp4",
+        "thumbnail_ms": 14000
+      }
+    ],
+    "metadata": {
+      "instagram": {
+        "type": "reel",
+        "shouldShareToFeed": true
+      }
+    },
+    "calendar_hook": "Steal this link page layout: anatomy of a florist's page",
+    "showcase": null,
+    "status": "made",
+    "buffer_post_id": null,
+    "made_with": "motion-reel"
+  },
+  {
+    "id": "dec16-ig-motion-3sec",
+    "date": "2026-12-16",
+    "time": "18:30",
+    "platform": "instagram",
+    "channel_id": "6b12fd1e8541f09ecb46b4bb",
+    "text": "The 3-second test: open your link in bio and start a timer. Can a new visitor find your booking button before it runs out?\n\nBoth demo pages here pass, because the button sits on the first screen.\n\nIf yours is buried, move it to the top and make it the biggest thing on the page.\n\nBuild your link page free at contentanchor.com\n\n#linkinbio #smallbusiness #instagramtips #restaurantmarketing #hotelmarketing",
+    "assets": [
+      {
+        "type": "video",
+        "path": "week2/reel-dec16-three-second-test.mp4",
+        "thumbnail_ms": 1200
+      }
+    ],
+    "metadata": {
+      "instagram": {
+        "type": "reel",
+        "shouldShareToFeed": true
+      }
+    },
+    "calendar_hook": "The 3-second test for your booking button",
+    "showcase": null,
+    "status": "made",
+    "buffer_post_id": null,
+    "made_with": "motion-reel"
+  },
+  {
+    "id": "dec16-pin-motion-anatomy",
+    "date": "2026-12-16",
+    "time": "21:30",
+    "platform": "pinterest",
+    "channel_id": "6b1485ce8541f09ecb5ccfab",
+    "text": "Link in bio layout ideas for florists and small shops: photo and name up top, a first-order discount code, prices and Buy buttons on every bouquet, and delivery days answered up front. Demo page for a made-up florist, built with ContentLinks. Tap to see it live.",
+    "assets": [
+      {
+        "type": "image",
+        "path": "week2/pin-dec16-link-page-anatomy.png",
+        "alt": "Infographic pin titled Anatomy of a florist's link page, with a full demo link page for a made-up florist and four labels: photo and name up top, a reason to tap now, prices on every card, answer questions early."
+      }
+    ],
+    "metadata": {
+      "pinterest": {
+        "title": "Anatomy of a Florist Link in Bio Page: 4 Layout Ideas",
+        "url": "https://contentanchor.com/demo-sorrel-plum",
+        "boardServiceId": "962785295279754113"
+      }
+    },
+    "calendar_hook": "Anatomy of a florist's link page (infographic pin)",
+    "showcase": null,
+    "status": "made",
+    "buffer_post_id": null,
+    "made_with": "motion-reel"
   }
 ]

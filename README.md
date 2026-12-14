@@ -21,6 +21,19 @@ Raw link pattern: `https://raw.githubusercontent.com/Monk-Sai/contentanchor-soci
 - Captions: plain words, short lines, no em dashes, at most 5 hashtags. Teach first; ContentLinks is the example, not the ad.
 - Accuracy: never invent user numbers, revenue, customer names, results or statistics. Tool claims must match what the tool really does.
 
+## Motion Reel (from 15 Dec 2026)
+
+Reels and the 21:30 Pinterest pins are made with the Motion Reel plugin (skill `motion-reel:motion-reel`) when a run has it. Film sources live in `motion/` (see `motion/README.md`).
+
+- Work outside the repo (for example `/home/claude/reels`): `node <skill>/scripts/scaffold.mjs <film> --duration 15 --formats 9x16`, then `uv run <skill>/scripts/beats.py <film> --synth --flavor house|tabla|lofi`.
+- Render with `--format 9x16` on every render.mjs call (the default is 16x9). Contact sheets: `render.mjs --film <film> --contact --format 9x16`.
+- Real screens only: crop and move showcase screenshots, tool screenshots or carousel slides. Never draw a fake ContentLinks screen. Say on screen that demo pages are for made-up businesses.
+- Hook on frame 0, something new every 2 to 4 s, end card with contentanchor.com held at least 1.5 s. Keep text inside the 9:16 safe area (x 72 to 930, y 250 to 1490).
+- Three critique rounds on contact sheets before the final render (`--video-only`, then `sfx.mjs` and `mix.mjs`, which masters to -14 LUFS). Each film takes about 4 minutes to render.
+- Copy `out/<film>/final.mp4` to `weekN/reel-decDD-<topic>.mp4` and the film source (no assets or audio) to `motion/<film>/`.
+- Pinterest pins from a film: render a poster frame designed as an infographic or inspiration grid, crop the middle 1080x1620 to 2:3, resize to 1000x1500 and add a contentanchor.com footer. Pins should make people curious (ideas, anatomy, before and after, "which would you tap"), not just preview a template. Link each pin to the page it shows (the demo page) when there is one.
+- If the plugin is not available in a run, fall back to `scripts/video_render.py` and `scripts/tip_pin.py`.
+
 ## Buffer
 
 - Organization: "My organization".
