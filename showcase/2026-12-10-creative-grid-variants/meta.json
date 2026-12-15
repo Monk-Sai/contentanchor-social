@@ -1,0 +1,46 @@
+{
+  "kind": "variants",
+  "board": "Link in Bio Tips for Creators",
+  "template": "Creative Grid",
+  "theme": "Paper",
+  "tier": "premium",
+  "niche": "illustrators",
+  "page_name": "Hattie Rook",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/freelancers",
+  "demo_url": "https://contentanchor.com/demo-hattie-rook",
+  "features": [
+    "The same page in four themes",
+    "Three-column grid on phones",
+    "Big feature card",
+    "Theme switch keeps text, links and photos"
+  ],
+  "alt": "The same illustrator link page for Hattie Rook in four themes: Paper, Candy, Midnight and Peach Sky.",
+  "variants": [
+    {
+      "file": "variants/paper.png",
+      "theme": "Paper",
+      "tier": "free"
+    },
+    {
+      "file": "variants/candy.png",
+      "theme": "Candy",
+      "tier": "free"
+    },
+    {
+      "file": "variants/midnight.png",
+      "theme": "Midnight",
+      "tier": "free"
+    },
+    {
+      "file": "variants/peach-sky.png",
+      "theme": "Peach Sky",
+      "tier": "premium"
+    }
+  ],
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}

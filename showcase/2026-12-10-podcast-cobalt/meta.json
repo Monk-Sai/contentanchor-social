@@ -1,0 +1,24 @@
+{
+  "kind": "page",
+  "board": "Link in Bio Tips for Creators",
+  "template": "Podcast",
+  "theme": "Cobalt",
+  "tier": "free",
+  "niche": "podcasters",
+  "page_name": "The Kettle Hour",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/podcasters",
+  "demo_url": "https://contentanchor.com/demo-the-kettle-hour",
+  "features": [
+    "Newest episode on top",
+    "Where to listen links",
+    "Past episodes carousel",
+    "Pitch a guest button"
+  ],
+  "alt": "An electric blue link page for The Kettle Hour, a podcast, with a yellow kettle cover, the newest episode on a microphone photo and four places to listen.",
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}

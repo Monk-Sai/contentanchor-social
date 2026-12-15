@@ -1,0 +1,25 @@
+{
+  "kind": "page",
+  "board": "Link in Bio Ideas for Small Business",
+  "template": "Shop Pro",
+  "theme": "Linen",
+  "tier": "premium",
+  "niche": "bakeries",
+  "page_name": "Morning Fold",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/small-business",
+  "demo_url": "https://contentanchor.com/demo-morning-fold",
+  "features": [
+    "Pre-order button",
+    "Products with prices",
+    "First-order discount code",
+    "Opening hours with open now",
+    "Swipeable menu photos"
+  ],
+  "alt": "A warm oatmeal link page for Morning Fold, a Minneapolis bakery, with a croissant photo header, a pre-order button and two product cards with prices.",
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}

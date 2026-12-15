@@ -1,0 +1,24 @@
+{
+  "kind": "before_after",
+  "board": "Link in Bio Tips for Creators",
+  "template": "Social Links",
+  "theme": "Gazette",
+  "tier": "free",
+  "niche": "food bloggers",
+  "page_name": "Thimble Kitchen",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/creators",
+  "demo_url": "https://contentanchor.com/demo-thimble-kitchen",
+  "features": [
+    "Newest recipe on top",
+    "One clear button for the weekly email",
+    "Recipe carousel",
+    "Four clear links instead of eleven vague buttons"
+  ],
+  "alt": "Before: a plain link page of eleven grey buttons with vague labels like Click here and Link 2. After: a cream newspaper style ContentLinks page for Thimble Kitchen with the newest recipe photo on top and four clearly named links.",
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}

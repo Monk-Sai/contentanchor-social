@@ -1,0 +1,24 @@
+{
+  "kind": "page",
+  "board": "Link in Bio Ideas for Small Business",
+  "template": "Salon",
+  "theme": "Mono",
+  "tier": "free",
+  "niche": "barbers",
+  "page_name": "Linden & Lather",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/salons",
+  "demo_url": "https://contentanchor.com/demo-linden-and-lather",
+  "features": [
+    "Book a chair button",
+    "Services carousel with prices",
+    "Opening hours with open now",
+    "Text and call buttons"
+  ],
+  "alt": "A black and white link page for Linden & Lather, a Pittsburgh barbershop, with a Book a chair button and a carousel of cuts with prices.",
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}

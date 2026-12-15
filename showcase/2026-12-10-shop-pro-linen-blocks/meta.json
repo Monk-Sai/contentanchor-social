@@ -1,0 +1,52 @@
+{
+  "kind": "blocks",
+  "board": "Link in Bio Ideas for Small Business",
+  "template": "Shop Pro",
+  "theme": "Linen",
+  "tier": "premium",
+  "niche": "bakeries",
+  "page_name": "Morning Fold",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/small-business",
+  "demo_url": "https://contentanchor.com/demo-morning-fold",
+  "features": [
+    "Button",
+    "Product card",
+    "Discount code",
+    "Opening hours",
+    "Carousel"
+  ],
+  "alt": "Five close-ups from the Morning Fold bakery demo page: a pre-order button, a product card with a price, a discount code, opening hours with an open now label, and a photo carousel.",
+  "blocks": [
+    {
+      "file": "blocks/preorder-button.png",
+      "block": "Button",
+      "what_it_does": "Opens the bakery's pre-order page in one tap"
+    },
+    {
+      "file": "blocks/product.png",
+      "block": "Product card",
+      "what_it_does": "Shows a product photo, name, price and a button to order it"
+    },
+    {
+      "file": "blocks/discount.png",
+      "block": "Discount code",
+      "what_it_does": "Shows a code that visitors copy with one tap"
+    },
+    {
+      "file": "blocks/hours.png",
+      "block": "Opening hours",
+      "what_it_does": "Lists the week's hours and shows whether the shop is open right now, in the shop's own time zone"
+    },
+    {
+      "file": "blocks/carousel.png",
+      "block": "Carousel",
+      "what_it_does": "Swipeable photos, each with its own title, caption and link"
+    }
+  ],
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}

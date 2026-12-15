@@ -1,0 +1,25 @@
+{
+  "kind": "page",
+  "board": "Link in Bio Tips for Creators",
+  "template": "Streamer",
+  "theme": "Arcade",
+  "tier": "premium",
+  "niche": "streamers",
+  "page_name": "CometCozy",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/streamers",
+  "demo_url": "https://contentanchor.com/demo-cometcozy",
+  "features": [
+    "Banner header with round photo",
+    "Animated schedule heading",
+    "Merch product card",
+    "Discount code",
+    "Arcade theme with glow"
+  ],
+  "alt": "A dark arcade style link page for CometCozy, a cozy games streamer, with a pixel art comet over a cabin, a live schedule and a pastel mug for sale.",
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}

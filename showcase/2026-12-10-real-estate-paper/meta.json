@@ -1,0 +1,25 @@
+{
+  "kind": "page",
+  "board": "Link in Bio Ideas for Small Business",
+  "template": "Real Estate",
+  "theme": "Paper",
+  "tier": "free",
+  "niche": "realtors",
+  "page_name": "Porch & Pine Homes",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/real-estate-agents",
+  "demo_url": "https://contentanchor.com/demo-porch-and-pine",
+  "features": [
+    "Just listed photo card",
+    "Book a showing button",
+    "Listings carousel with prices",
+    "Call and text buttons",
+    "Save contact card"
+  ],
+  "alt": "A clean white link page for Porch & Pine Homes, an Asheville real estate team, with a just listed farmhouse photo, a Book a showing button and a carousel of homes for sale.",
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}

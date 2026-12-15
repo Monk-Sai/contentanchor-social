@@ -1,0 +1,25 @@
+{
+  "kind": "page",
+  "board": "Link in Bio Tips for Creators",
+  "template": "Author",
+  "theme": "Journal",
+  "tier": "premium",
+  "niche": "authors",
+  "page_name": "Odessa Vane",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/authors",
+  "demo_url": "https://contentanchor.com/demo-odessa-vane",
+  "features": [
+    "Shape header",
+    "Book product card with price",
+    "Free first chapter link",
+    "Quote in the author's words",
+    "Topic tags"
+  ],
+  "alt": "A cream and amber link page for Odessa Vane, a novelist, with fanned book pages in a rounded frame and her new book, The Winter Ledger, for sale.",
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}

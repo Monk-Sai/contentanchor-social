@@ -1,0 +1,25 @@
+{
+  "kind": "page",
+  "board": "Link in Bio Ideas for Small Business",
+  "template": "Business Card",
+  "theme": "Mint",
+  "tier": "free",
+  "niche": "dentists",
+  "page_name": "Clove & Mint Dental",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/dentists",
+  "demo_url": "https://contentanchor.com/demo-clove-and-mint",
+  "features": [
+    "Book a cleaning button",
+    "Call and text buttons",
+    "Office hours with open now",
+    "FAQ for new patients",
+    "Save contact card"
+  ],
+  "alt": "A fresh mint green link page for Clove & Mint Dental, a Columbus family dentist, with a bamboo toothbrush photo, a Book a cleaning button and office hours.",
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}

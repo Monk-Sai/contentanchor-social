@@ -1,0 +1,30 @@
+{
+  "kind": "editor",
+  "board": "Link in Bio Tips for Creators",
+  "template": "Creative Grid",
+  "theme": "Paper",
+  "tier": "premium",
+  "niche": "illustrators",
+  "page_name": "Hattie Rook",
+  "fictional": true,
+  "template_url": "https://contentanchor.com/templates/freelancers",
+  "demo_url": "https://contentanchor.com/demo-hattie-rook",
+  "features": [
+    "Phone editor with a bottom sheet",
+    "Themes panel in Settings",
+    "One tap applies a theme to every block",
+    "Undo after a theme switch"
+  ],
+  "alt": "Screen recording of the ContentLinks phone editor switching Hattie Rook's illustrator page from the Paper theme to Peach Sky.",
+  "editor_steps": [
+    "Open Settings, then Themes",
+    "Scroll the theme list",
+    "Switch theme from Paper to Peach Sky",
+    "Close the editor sheet and scroll the page in its new theme"
+  ],
+  "built_by": "claude-code",
+  "posted": {
+    "pinterest": null,
+    "instagram": null
+  }
+}
