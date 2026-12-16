@@ -22,10 +22,17 @@
       "asset": "week1/pin-dec09-salon-candy.png",
       "board": "Link in bio templates"
     },
-    "instagram": {
-      "date": "2026-12-13",
-      "buffer_post_id": "6b17bd616b08eb5005fd377e",
-      "asset": "week1/dec13-slide-01..10.png"
-    }
+    "instagram": [
+      {
+        "date": "2026-12-13",
+        "buffer_post_id": "6b17bd616b08eb5005fd377e",
+        "asset": "week1/dec13-slide-01..10.png"
+      },
+      {
+        "date": "2026-12-18",
+        "buffer_post_id": "6b22279d3926306790451857",
+        "asset": "week2/reel-dec18-salon-bookings.mp4"
+      }
+    ]
   }
 }

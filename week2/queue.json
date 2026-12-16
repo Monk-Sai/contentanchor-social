@@ -22,8 +22,8 @@
     },
     "calendar_hook": "What to Put in Your Shop's Link in Bio",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null
+    "status": "queued",
+    "buffer_post_id": "6b2227887015302f331f7de2"
   },
   {
     "id": "dec18-ig-carousel",
@@ -82,8 +82,8 @@
     },
     "calendar_hook": "What to put in your shop's link in bio (6 links, in order)",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null
+    "status": "queued",
+    "buffer_post_id": "6b22279c15fab30c3c5be537"
   },
   {
     "id": "dec18-yt-slides",
@@ -109,8 +109,8 @@
     },
     "calendar_hook": "What to put in your shop's link in bio",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null
+    "status": "queued",
+    "buffer_post_id": "6b22279d1052e0dcc41d9936"
   },
   {
     "id": "dec18-ig-reel",
@@ -135,8 +135,8 @@
     "showcase": [
       "2026-12-08-salon-candy"
     ],
-    "status": "made",
-    "buffer_post_id": null
+    "status": "queued",
+    "buffer_post_id": "6b22279d3926306790451857"
   },
   {
     "id": "dec18-yt-reel",
@@ -162,8 +162,9 @@
     },
     "calendar_hook": "A salon link in bio, built for bookings",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null
+    "status": "failed",
+    "buffer_post_id": null,
+    "note": "Buffer create_post refused on 2026-12-16: \"Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.\" The 13:00 Short (dec18-yt-slides) took the day's only YouTube slot."
   },
   {
     "id": "dec18-pin-pm",
@@ -188,8 +189,8 @@
     },
     "calendar_hook": "Link in Bio Ideas for Small Business: 5 Links to Add",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null
+    "status": "queued",
+    "buffer_post_id": "6b22279e7015302f331f86d4"
   },
   {
     "id": "dec19-pin-am",
