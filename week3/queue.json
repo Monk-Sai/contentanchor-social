@@ -1,0 +1,787 @@
+[
+ {
+  "id": "dec21-pin-am",
+  "date": "2026-12-21",
+  "time": "08:30",
+  "platform": "pinterest",
+  "channel_id": "6b1485ce8541f09ecb5ccfab",
+  "text": "A link in bio page for a novelist: a shape header, a book card with a price, a free first chapter link, a quote in the author's words and topic tags. Built with the Author template and Journal theme, both Premium in ContentLinks.\n\nDemo page for a made-up business. Tap to see it live, then build your own link page at contentanchor.com",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week3/pin-dec21-author-journal.png",
+    "alt": "Pin showing a demo Author template link page: A cream and amber link page for Odessa Vane, a novelist, with fanned book pages in a rounded frame and her new book, The Winter Ledger, for sale."
+   }
+  ],
+  "metadata": {
+   "pinterest": {
+    "title": "Link in Bio Template for Authors",
+    "url": "https://contentanchor.com/demo-odessa-vane",
+    "boardServiceId": "962785295279754113"
+   }
+  },
+  "calendar_hook": "Link in Bio Template for Authors",
+  "showcase": [
+   "2026-12-10-author-journal"
+  ],
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "dec21-ig-carousel",
+  "date": "2026-12-21",
+  "time": "12:30",
+  "platform": "instagram",
+  "channel_id": "6b12fd1e8541f09ecb46b4bb",
+  "text": "Is your link page ready for the last days of December?\n\n4 swaps:\n1. A gift guide at the top\n2. A sale link with the end date on the button\n3. Your last order day\n4. An away note that says when you're back\n\nThen swap it all back in January. Save this for later.\n\nBuild a link page that's easy to change at contentanchor.com\n\n#linkinbio #holidaymarketing #smallbusiness #creatortips #instagramtips",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week3/dec21-slide-01.png",
+    "alt": "Holiday link page checklist: get your link page holiday-ready. 4 swaps for the last days of December."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec21-slide-02.png",
+    "alt": "1. A gift guide at the top: 3 to 5 things people can buy as gifts, with prices, above everything else."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec21-slide-03.png",
+    "alt": "2. A sale link with an end date. Instead of Shop the sale, write Holiday sale, ends Sunday."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec21-slide-04.png",
+    "alt": "3. Your last order day. Instead of Order now, write Last day to order: Friday."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec21-slide-05.png",
+    "alt": "4. An away note. Instead of Contact me, write Back on 2 Jan. Orders still open."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec21-slide-06.png",
+    "alt": "Then swap it all back in January. One page, easy to change. Build yours free at contentanchor.com."
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "post",
+    "shouldShareToFeed": true
+   }
+  },
+  "calendar_hook": "Holiday link page checklist: gift guide, sale link, away note",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "dec21-yt-slides",
+  "date": "2026-12-21",
+  "time": "13:00",
+  "platform": "youtube",
+  "channel_id": "6b12fdb88541f09ecb46b9ee",
+  "text": "4 link in bio swaps for the last days of December: a gift guide at the top, a sale link with an end date, your last order day and an away note. Then swap it all back in January.\n\nBuild yours: https://contentanchor.com",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week3/dec21-short-slides.mp4"
+   }
+  ],
+  "metadata": {
+   "youtube": {
+    "type": "short",
+    "title": "Is Your Link Page Holiday-Ready? 4 Quick Swaps #shorts",
+    "categoryId": "26",
+    "madeForKids": false,
+    "privacy": "public"
+   }
+  },
+  "calendar_hook": "Holiday link page checklist: gift guide, sale link, away note",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "dec21-ig-reel",
+  "date": "2026-12-21",
+  "time": "18:30",
+  "platform": "instagram",
+  "channel_id": "6b12fd1e8541f09ecb46b4bb",
+  "text": "Fix my bio: 11 grey buttons, no order, labels like \"Click here\" and \"Link 2\".\n\nThe fix:\n1. Newest recipe on top\n2. One clear button that says what you get\n3. 4 clear links instead of 11\n\nThimble Kitchen is a demo page for a made-up food blog, built with the free Social Links template and Gazette theme in ContentLinks.\n\nWhich of your buttons would you cut first?\n\n#linkinbio #fixmybio #creatortips #foodblogger #linkinbioideas",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week3/reel-dec21-fix-my-bio.mp4"
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  },
+  "calendar_hook": "Fix my bio: 11 vague buttons to 4 clear links (demo makeover)",
+  "showcase": [
+   "2026-12-10-social-links-gazette"
+  ],
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "dec21-yt-reel",
+  "date": "2026-12-21",
+  "time": "19:00",
+  "platform": "youtube",
+  "channel_id": "6b12fdb88541f09ecb46b9ee",
+  "text": "A before and after link page makeover: 11 vague grey buttons become one clear page with the newest recipe on top, one email button and 4 clear links. Thimble Kitchen is a demo page for a made-up food blog, built with ContentLinks.\n\nFix yours: https://contentanchor.com",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week3/reel-dec21-fix-my-bio.mp4"
+   }
+  ],
+  "metadata": {
+   "youtube": {
+    "type": "short",
+    "title": "Fix My Bio: 11 Vague Buttons to 4 Clear Links #shorts",
+    "categoryId": "26",
+    "madeForKids": false,
+    "privacy": "public"
+   }
+  },
+  "calendar_hook": "Fix my bio: 11 vague buttons to 4 clear links (demo makeover)",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "dec21-pin-pm",
+  "date": "2026-12-21",
+  "time": "21:30",
+  "platform": "pinterest",
+  "channel_id": "6b1485ce8541f09ecb5ccfab",
+  "text": "Link in bio before and after: 11 vague grey buttons became one clear link page with the newest recipe on top, one email button and 4 clear links. Link page layout ideas for food bloggers and creators. Demo page for a made-up food blog.",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week3/pin-dec21-before-after.png",
+    "alt": "Before and after link pages for Thimble Kitchen, a made-up food blog. Before: 11 grey buttons with vague labels like Click here and Link 2. After: a cream page with the newest recipe photo on top, a Get Sunday's recipe by email button and clear recipe links."
+   }
+  ],
+  "metadata": {
+   "pinterest": {
+    "title": "Link in Bio Ideas: Before and After Makeover for a Food Blog",
+    "url": "https://contentanchor.com/demo-thimble-kitchen",
+    "boardServiceId": "962785295279754113"
+   }
+  },
+  "calendar_hook": "Link in Bio Ideas: Before and After Makeover for a Food Blog",
+  "showcase": [
+   "2026-12-10-social-links-gazette"
+  ],
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "dec22-pin-am",
+  "date": "2026-12-22",
+  "time": "08:30",
+  "platform": "pinterest",
+  "channel_id": "6b1485ce8541f09ecb5ccfab",
+  "text": "A link in bio page for a family dentist: a Book a cleaning button, call and text buttons, office hours with open now, an FAQ for new patients and a save contact card. Built with the free Business Card template and Mint theme in ContentLinks.\n\nDemo page for a made-up business. Tap to see it live, then build your own link page at contentanchor.com",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week3/pin-dec22-business-card-mint.png",
+    "alt": "Pin showing a demo Business Card template link page: A fresh mint green link page for Clove & Mint Dental, a Columbus family dentist, with a bamboo toothbrush photo, a Book a cleaning button and office hours."
+   }
+  ],
+  "metadata": {
+   "pinterest": {
+    "title": "Free Link in Bio Template for Dentists",
+    "url": "https://contentanchor.com/demo-clove-and-mint",
+    "boardServiceId": "962785295279754113"
+   }
+  },
+  "calendar_hook": "Free Link in Bio Template for Dentists",
+  "showcase": [
+   "2026-12-10-business-card-mint"
+  ],
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "dec22-ig-carousel",
+  "date": "2026-12-22",
+  "time": "12:30",
+  "platform": "instagram",
+  "channel_id": "6b12fd1e8541f09ecb46b4bb",
+  "text": "Print one QR code for the whole holiday season.\n\nPoint it at your link page, not at one product. Then change the page, not the code: gift guide in December, sale in January.\n\nSwipe for the 5 steps, and test it with two phones before you print.\n\nFree QR Code Maker and a free link page at contentanchor.com\n\n#qrcode #smallbusiness #freetools #linkinbio #smallbusinesstips",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week3/dec22-slide-01.png",
+    "alt": "Free tool demo: print one QR code and update it all season, with a free QR Code Maker plus your link page."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec22-slide-02.png",
+    "alt": "1. Point it at your link page, not at one product. Your link page address stays the same when what's on it changes."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec22-slide-03.png",
+    "alt": "2. Make the code: open the free QR Code Maker at contentanchor.com, paste your link page address and get your code."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec22-slide-04.png",
+    "alt": "3. Print it where people wait: shop counter, menu, gift tags, packaging, your market stall sign."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec22-slide-05.png",
+    "alt": "4. Change the page, not the code: gift guide in December, sale in January. Same printed code, new top block."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec22-slide-06.png",
+    "alt": "5. Test it before you print: scan it with two different phones, from arm's length, in the light where it will hang."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec22-slide-07.png",
+    "alt": "A QR code and a link page that keeps up. QR Code Maker and ContentLinks, both at contentanchor.com."
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "post",
+    "shouldShareToFeed": true
+   }
+  },
+  "calendar_hook": "Print one QR code, update it all season (free QR Code Maker)",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "dec22-yt-slides",
+  "date": "2026-12-22",
+  "time": "13:00",
+  "platform": "youtube",
+  "channel_id": "6b12fdb88541f09ecb46b9ee",
+  "text": "Point one printed QR code at your link page, then update the page instead of reprinting: gift guide in December, sale in January. Made with the free QR Code Maker.\n\nTry it: https://contentanchor.com",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week3/dec22-short-slides.mp4"
+   }
+  ],
+  "metadata": {
+   "youtube": {
+    "type": "short",
+    "title": "One QR Code for the Whole Holiday Season (Free Tool) #shorts",
+    "categoryId": "26",
+    "madeForKids": false,
+    "privacy": "public"
+   }
+  },
+  "calendar_hook": "Print one QR code, update it all season (free QR Code Maker)",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "dec22-ig-reel",
+  "date": "2026-12-22",
+  "time": "18:30",
+  "platform": "instagram",
+  "channel_id": "6b12fd1e8541f09ecb46b4bb",
+  "text": "Turn your link page into a holiday gift guide.\n\n5 blocks:\n1. Gift picks with prices\n2. One pre-order button\n3. A code people copy in one tap\n4. Opening hours that show if you're open now\n5. Swipeable photos, each with its own link\n\nMorning Fold is a demo page for a made-up bakery, built with the Shop Pro template and Linen theme in ContentLinks (Premium).\n\nSave this for your holiday update.\n\n#linkinbio #giftguide #smallbusiness #holidaymarketing #linkinbioideas",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week3/reel-dec22-gift-guide.mp4"
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  },
+  "calendar_hook": "Turn your link page into a holiday gift guide in 30 seconds",
+  "showcase": [
+   "2026-12-10-shop-pro-linen-blocks",
+   "2026-12-10-shop-pro-linen"
+  ],
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "dec22-yt-reel",
+  "date": "2026-12-22",
+  "time": "19:00",
+  "platform": "youtube",
+  "channel_id": "6b12fdb88541f09ecb46b9ee",
+  "text": "5 link page blocks that make a holiday gift guide: gift picks with prices, a pre-order button, a discount code, opening hours and swipeable photos. Morning Fold is a demo page for a made-up bakery, built with ContentLinks.\n\nMake yours: https://contentanchor.com",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week3/reel-dec22-gift-guide.mp4"
+   }
+  ],
+  "metadata": {
+   "youtube": {
+    "type": "short",
+    "title": "Turn Your Link Page Into a Holiday Gift Guide #shorts",
+    "categoryId": "26",
+    "madeForKids": false,
+    "privacy": "public"
+   }
+  },
+  "calendar_hook": "Turn your link page into a holiday gift guide in 30 seconds",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "dec22-pin-pm",
+  "date": "2026-12-22",
+  "time": "21:30",
+  "platform": "pinterest",
+  "channel_id": "6b1485ce8541f09ecb5ccfab",
+  "text": "Holiday gift guide link in bio ideas for small business: gift picks with prices, one pre-order button, a discount code people copy in one tap, opening hours and swipeable photos. Blocks from a demo page for a made-up bakery.",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week3/pin-dec22-gift-guide-blocks.png",
+    "alt": "Five link page blocks from Morning Fold, a made-up bakery, arranged as a grid: a Pre-order Saturday pastries button, a croissant box product card at $24, a FIRSTFOLD discount code, bakery hours with open now, and a cardamom bun photo carousel."
+   }
+  ],
+  "metadata": {
+   "pinterest": {
+    "title": "Holiday Gift Guide Link in Bio Ideas: 5 Blocks for Small Business",
+    "url": "https://contentanchor.com/demo-morning-fold",
+    "boardServiceId": "962785295279754113"
+   }
+  },
+  "calendar_hook": "Holiday Gift Guide Link in Bio Ideas: 5 Blocks for Small Business",
+  "showcase": [
+   "2026-12-10-shop-pro-linen-blocks"
+  ],
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "dec23-pin-am",
+  "date": "2026-12-23",
+  "time": "08:30",
+  "platform": "pinterest",
+  "channel_id": "6b1485ce8541f09ecb5ccfab",
+  "text": "A link in bio page for a podcast: the newest episode on top, where to listen links, a past episodes carousel and a Pitch a guest button. Built with the free Podcast template and Cobalt theme in ContentLinks.\n\nDemo page for a made-up business. Tap to see it live, then build your own link page at contentanchor.com",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week3/pin-dec23-podcast-cobalt.png",
+    "alt": "Pin showing a demo Podcast template link page: An electric blue link page for The Kettle Hour, a podcast, with a yellow kettle cover, the newest episode on a microphone photo and four places to listen."
+   }
+  ],
+  "metadata": {
+   "pinterest": {
+    "title": "Free Link in Bio Template for Podcasters",
+    "url": "https://contentanchor.com/demo-the-kettle-hour",
+    "boardServiceId": "962785295279754113"
+   }
+  },
+  "calendar_hook": "Free Link in Bio Template for Podcasters",
+  "showcase": [
+   "2026-12-10-podcast-cobalt"
+  ],
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "dec23-ig-carousel",
+  "date": "2026-12-23",
+  "time": "12:30",
+  "platform": "instagram",
+  "channel_id": "6b12fd1e8541f09ecb46b4bb",
+  "text": "Bento layout of the week: an illustrator's link page, block by block.\n\n1. Name and one line\n2. One big feature card for the newest print\n3. Two small cards beside it\n4. A row of 3 photos\n5. Class and contact, side by side\n\nPlus the same page in 4 themes: Paper, Candy and Midnight are free themes, Peach Sky is Premium.\n\nHattie Rook is a demo page for a made-up illustrator, built with ContentLinks. Steal the layout at contentanchor.com\n\n#bentolayout #linkinbio #illustrator #artistsoninstagram #linkinbioideas",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week3/dec23-slide-01.png",
+    "alt": "Bento layout of the week: an illustrator's page, block by block. A phone showing the Hattie Rook demo page for a made-up illustrator."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec23-slide-02.png",
+    "alt": "1. Name and one line: the Hattie Rook header with a round photo and the line Watercolor foxes, hares and wildflowers. Portland, Maine."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec23-slide-03.png",
+    "alt": "2. One big feature card: New print: Fox and Kit, signed A4 giclée, $40, over a watercolour of two foxes."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec23-slide-04.png",
+    "alt": "3. Two small cards beside it: Shop prints from $25, and Pet portraits, booking spring."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec23-slide-05.png",
+    "alt": "4. A row of 3 photos: Tulips, Red fox and Meadow watercolours side by side."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec23-slide-06.png",
+    "alt": "5. Class and contact, side by side: Sunday watercolor class, six seats, $45, paints included, next to a Say hello card."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec23-slide-07.png",
+    "alt": "Same page, 4 themes: Paper, Candy and Midnight are free themes, Peach Sky is a Premium theme. Text, links and photos stay put when you change themes."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec23-slide-08.png",
+    "alt": "Steal this layout: feature card, two small cards, a photo row. Build your own bento link page free at contentanchor.com."
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "post",
+    "shouldShareToFeed": true
+   }
+  },
+  "calendar_hook": "Bento layout of the week: an illustrator's page, block by block",
+  "showcase": [
+   "2026-12-10-creative-grid-variants"
+  ],
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "dec23-yt-slides",
+  "date": "2026-12-23",
+  "time": "13:00",
+  "platform": "youtube",
+  "channel_id": "6b12fdb88541f09ecb46b9ee",
+  "text": "An illustrator's link page, block by block: name and one line, a big feature card, two small cards, a row of 3 photos, and class plus contact side by side. Demo page for a made-up illustrator, built with ContentLinks.\n\nBuild yours: https://contentanchor.com",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week3/dec23-short-slides.mp4"
+   }
+  ],
+  "metadata": {
+   "youtube": {
+    "type": "short",
+    "title": "Steal This Bento Link Page Layout: An Illustrator's Page #shorts",
+    "categoryId": "26",
+    "madeForKids": false,
+    "privacy": "public"
+   }
+  },
+  "calendar_hook": "Bento layout of the week: an illustrator's page, block by block",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "dec23-ig-reel",
+  "date": "2026-12-23",
+  "time": "18:30",
+  "platform": "instagram",
+  "channel_id": "6b12fd1e8541f09ecb46b4bb",
+  "text": "Which one would you tap? A, B, C or D?\n\nPlot twist: it's the same page. One tap in the ContentLinks editor switches the theme, and the text, links and photos stay put.\n\nA Paper, B Candy, C Midnight (free themes), D Peach Sky (Premium).\n\nHattie Rook is a demo page for a made-up illustrator.\n\nTell me your pick below.\n\n#linkinbio #bentolayout #illustrator #creatortips #linkinbioideas",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week3/reel-dec23-which-would-you-tap.mp4"
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  },
+  "calendar_hook": "Which would you tap? Same page, 4 themes (demo page)",
+  "showcase": [
+   "2026-12-10-creative-grid-variants",
+   "2026-12-10-creative-grid-editor"
+  ],
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "dec23-yt-reel",
+  "date": "2026-12-23",
+  "time": "19:00",
+  "platform": "youtube",
+  "channel_id": "6b12fdb88541f09ecb46b9ee",
+  "text": "4 versions of one link page: Paper, Candy, Midnight and Peach Sky. Then the real editor switching the theme in one tap, with the text, links and photos kept. Demo page for a made-up illustrator, built with ContentLinks.\n\nPick your look: https://contentanchor.com",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week3/reel-dec23-which-would-you-tap.mp4"
+   }
+  ],
+  "metadata": {
+   "youtube": {
+    "type": "short",
+    "title": "Which Link Page Would You Tap? Same Page, 4 Themes #shorts",
+    "categoryId": "26",
+    "madeForKids": false,
+    "privacy": "public"
+   }
+  },
+  "calendar_hook": "Which would you tap? Same page, 4 themes (demo page)",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "dec23-pin-pm",
+  "date": "2026-12-23",
+  "time": "21:30",
+  "platform": "pinterest",
+  "channel_id": "6b1485ce8541f09ecb5ccfab",
+  "text": "One link page, 4 looks: the same illustrator link page in the Paper, Candy, Midnight and Peach Sky themes. Bento link page layout ideas for artists and creators. Which would you tap? Demo page for a made-up illustrator.",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week3/pin-dec23-which-would-you-tap.png",
+    "alt": "Four versions of the same illustrator link page for Hattie Rook, a made-up artist, lettered A to D: Paper, Candy, Midnight and Peach Sky themes, each with a fox watercolour feature card, with the question So: A, B, C or D?"
+   }
+  ],
+  "metadata": {
+   "pinterest": {
+    "title": "Link in Bio Ideas for Illustrators: Which Theme Would You Tap?",
+    "url": "https://contentanchor.com/demo-hattie-rook",
+    "boardServiceId": "962785295279754113"
+   }
+  },
+  "calendar_hook": "Link in Bio Ideas for Illustrators: Which Theme Would You Tap?",
+  "showcase": [
+   "2026-12-10-creative-grid-variants"
+  ],
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "dec24-pin-am",
+  "date": "2026-12-24",
+  "time": "08:30",
+  "platform": "pinterest",
+  "channel_id": "6b1485ce8541f09ecb5ccfab",
+  "text": "A link in bio page for a real estate team: a just listed photo card, a Book a showing button, a listings carousel with prices, call and text buttons and a save contact card. Built with the free Real Estate template and Paper theme in ContentLinks.\n\nDemo page for a made-up business. Tap to see it live, then build your own link page at contentanchor.com",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week3/pin-dec24-real-estate-paper.png",
+    "alt": "Pin showing a demo Real Estate template link page: A clean white link page for Porch & Pine Homes, an Asheville real estate team, with a just listed farmhouse photo, a Book a showing button and a carousel of homes for sale."
+   }
+  ],
+  "metadata": {
+   "pinterest": {
+    "title": "Free Link in Bio Template for Realtors",
+    "url": "https://contentanchor.com/demo-porch-and-pine",
+    "boardServiceId": "962785295279754113"
+   }
+  },
+  "calendar_hook": "Free Link in Bio Template for Realtors",
+  "showcase": [
+   "2026-12-10-real-estate-paper"
+  ],
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "dec24-ig-carousel",
+  "date": "2026-12-24",
+  "time": "12:30",
+  "platform": "instagram",
+  "channel_id": "6b12fd1e8541f09ecb46b4bb",
+  "text": "Rename your link buttons. 6 swaps:\n\n\"Click here\" to \"Get the free meal plan\"\n\"Link 2\" to \"Watch the new video\"\n\"Shop\" to \"Shop the winter prints\"\n\"NEW!!!\" to \"New: Sunday's recipe\"\n\"My website\" to \"Book a 20-minute call\"\n\"More links\" to nothing. Delete it.\n\nThe rule: a verb plus what they get, in 3 to 5 words.\n\nSave this for your next bio update. Make a link page with clear buttons at contentanchor.com\n\n#linkinbio #creatortips #instagramtips #contentcreator #linkinbioideas",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week3/dec24-slide-01.png",
+    "alt": "Creator tips: rename your link buttons, 6 swaps. Vague labels get skipped. Say what happens when they tap."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec24-slide-02.png",
+    "alt": "1. Say what they get: Click here becomes Get the free meal plan."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec24-slide-03.png",
+    "alt": "2. Drop the numbers: Link 2 becomes Watch the new video."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec24-slide-04.png",
+    "alt": "3. Name what's in the shop: Shop becomes Shop the winter prints."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec24-slide-05.png",
+    "alt": "4. New what? NEW!!! becomes New: Sunday's recipe."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec24-slide-06.png",
+    "alt": "5. Skip the homepage: My website becomes Book a 20-minute call."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec24-slide-07.png",
+    "alt": "6. Cut the overflow: if you need a More links button, the page has too many links. Delete it."
+   },
+   {
+    "type": "image",
+    "path": "week3/dec24-slide-08.png",
+    "alt": "The rule: a verb plus what they get, in 3 to 5 words. Make a link page with clear buttons, free at contentanchor.com."
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "post",
+    "shouldShareToFeed": true
+   }
+  },
+  "calendar_hook": "Rename your link buttons: 6 vague labels and what to write instead",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "dec24-yt-slides",
+  "date": "2026-12-24",
+  "time": "13:00",
+  "platform": "youtube",
+  "channel_id": "6b12fdb88541f09ecb46b9ee",
+  "text": "Vague link labels get skipped. 6 swaps, from Click here to Get the free meal plan. The rule: a verb plus what they get, in 3 to 5 words.\n\nMake yours: https://contentanchor.com",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week3/dec24-short-slides.mp4"
+   }
+  ],
+  "metadata": {
+   "youtube": {
+    "type": "short",
+    "title": "Rename Your Link in Bio Buttons: 6 Swaps That Get Taps #shorts",
+    "categoryId": "26",
+    "madeForKids": false,
+    "privacy": "public"
+   }
+  },
+  "calendar_hook": "Rename your link buttons: 6 vague labels and what to write instead",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "dec24-ig-reel",
+  "date": "2026-12-24",
+  "time": "18:30",
+  "platform": "instagram",
+  "channel_id": "6b12fd1e8541f09ecb46b4bb",
+  "text": "POV: your link in bio, one button at a time.\n\n14 links later, nobody knows what to tap. One page with the newest thing on top and clear labels fixes it.\n\nThe Kettle Hour is a demo page for a made-up podcast, built with the free Podcast template and Cobalt theme in ContentLinks.\n\nHow many links are in your bio right now?\n\n#linkinbio #creatortips #podcaster #contentcreator #linkinbioideas",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week3/reel-dec24-drowning-in-links.mp4"
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  },
+  "calendar_hook": "Mascot: drowning in 14 links, saved by one page",
+  "showcase": [
+   "2026-12-10-podcast-cobalt"
+  ],
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "dec24-yt-reel",
+  "date": "2026-12-24",
+  "time": "19:00",
+  "platform": "youtube",
+  "channel_id": "6b12fdb88541f09ecb46b9ee",
+  "text": "14 vague links in your bio vs one clear link page: the newest episode on top and 4 clearly labelled places to listen. The Kettle Hour is a demo page for a made-up podcast, built with ContentLinks.\n\nMake one page: https://contentanchor.com",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week3/reel-dec24-drowning-in-links.mp4"
+   }
+  ],
+  "metadata": {
+   "youtube": {
+    "type": "short",
+    "title": "Drowning in Links? Try One Page #shorts",
+    "categoryId": "26",
+    "madeForKids": false,
+    "privacy": "public"
+   }
+  },
+  "calendar_hook": "Mascot: drowning in 14 links, saved by one page",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "dec24-pin-pm",
+  "date": "2026-12-24",
+  "time": "21:30",
+  "platform": "pinterest",
+  "channel_id": "6b1485ce8541f09ecb5ccfab",
+  "text": "Drowning in links? Swap a pile of vague buttons for one clear link page: the newest episode on top and 4 clearly labelled places to listen. Link in bio ideas for podcasters and creators. Demo page for a made-up podcast.",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week3/pin-dec24-drowning-in-links.png",
+    "alt": "An orange cartoon blob buried in a pile of grey link buttons labelled Click here, Link 2 and NEW!!!, next to a phone showing The Kettle Hour, a made-up podcast's link page with the newest episode on top. Headline: Drowning in links? Try one page."
+   }
+  ],
+  "metadata": {
+   "pinterest": {
+    "title": "Too Many Links in Your Bio? Link Page Ideas for Podcasters",
+    "url": "https://contentanchor.com/demo-the-kettle-hour",
+    "boardServiceId": "962785295279754113"
+   }
+  },
+  "calendar_hook": "Too Many Links in Your Bio? Link Page Ideas for Podcasters",
+  "showcase": [
+   "2026-12-10-podcast-cobalt"
+  ],
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ }
+]

@@ -1,0 +1,10 @@
+{"slides":[
+{"kind":"cover","theme":"light","kicker":"Creator tips","title":"Rename your link buttons. <span class='accent'>6 swaps.</span>","sub":"Vague labels get skipped. Say what happens when they tap."},
+{"kind":"point","theme":"dark","num":"1","title":"Say what they get.","sub":"\"Click here\" tells nobody anything.","bad":"Click here","good":"Get the free meal plan"},
+{"kind":"point","theme":"light","num":"2","title":"Drop the numbers.","sub":"A visitor has no idea what Link 2 is.","bad":"Link 2","good":"Watch the new video"},
+{"kind":"point","theme":"dark","num":"3","title":"Name what's in the shop.","sub":"Give people a reason to open it.","bad":"Shop","good":"Shop the winter prints"},
+{"kind":"point","theme":"light","num":"4","title":"New what?","sub":"Put the thing right after the word new.","bad":"NEW!!!","good":"New: Sunday's recipe"},
+{"kind":"point","theme":"dark","num":"5","title":"Skip the homepage.","sub":"Send people straight to the action you want.","bad":"My website","good":"Book a 20-minute call"},
+{"kind":"point","theme":"light","num":"6","title":"Cut the overflow.","sub":"If you need a \"more links\" button, the page has too many links. Delete it.","bad":"More links","good":"4 clear links instead"},
+{"kind":"cta","theme":"dark","kicker":"The rule","title":"A verb plus what they get, in <span class='accent'>3 to 5 words.</span>","sub":"Save this for your next bio update. Make a link page with clear buttons, free at","cta":"contentanchor.com"}
+]}
