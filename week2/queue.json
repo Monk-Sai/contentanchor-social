@@ -215,8 +215,8 @@
     },
     "calendar_hook": "Link in Bio Checklist Before You Post",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null
+    "status": "queued",
+    "buffer_post_id": "6b237912df101201b0d7976a"
   },
   {
     "id": "dec19-ig-carousel",
@@ -334,8 +334,8 @@
     },
     "calendar_hook": "7 checks before you post your link in bio",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null
+    "status": "queued",
+    "buffer_post_id": "6b2379179e2b71323a1ac8ce"
   },
   {
     "id": "dec19-ig-reel",
@@ -358,8 +358,8 @@
     },
     "calendar_hook": "The 30-second weekly link page check",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null
+    "status": "queued",
+    "buffer_post_id": "6b23791cdf101201b0d7978c"
   },
   {
     "id": "dec19-yt-reel",
@@ -385,8 +385,9 @@
     },
     "calendar_hook": "The 30-second weekly link page check",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null
+    "status": "failed",
+    "buffer_post_id": null,
+    "note": "Buffer create_post refused on 2026-12-17: \"Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.\" The 13:00 Short (dec19-yt-slides) took the day's only YouTube slot."
   },
   {
     "id": "dec19-pin-pm",
@@ -411,8 +412,8 @@
     },
     "calendar_hook": "Is Your Link in Bio Ready? 4 Quick Checks",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null
+    "status": "queued",
+    "buffer_post_id": "6b237926df101201b0d79e81"
   },
   {
     "id": "dec20-pin-am",
