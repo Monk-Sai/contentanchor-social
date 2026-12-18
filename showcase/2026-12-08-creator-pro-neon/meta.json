@@ -23,10 +23,22 @@
       "asset": "week1/pin-dec10-creator-pro-neon.png",
       "board": "Link in bio templates"
     },
-    "instagram": {
-      "date": "2026-12-13",
-      "buffer_post_id": "6b17bd616b08eb5005fd377e",
-      "asset": "week1/dec13-slide-01..10.png"
-    }
+    "instagram": [
+      {
+        "date": "2026-12-13",
+        "buffer_post_id": "6b17bd616b08eb5005fd377e",
+        "asset": "week1/dec13-slide-01..10.png"
+      },
+      {
+        "date": "2026-12-20",
+        "buffer_post_id": "6b24ca9653ff05cb2904e493",
+        "asset": "week2/dec20-slide-01..07.png"
+      },
+      {
+        "date": "2026-12-20",
+        "buffer_post_id": "6b24caa297d06a145ab164b7",
+        "asset": "week2/reel-dec20-five-looks.mp4"
+      }
+    ]
   }
 }

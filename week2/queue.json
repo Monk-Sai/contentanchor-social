@@ -438,8 +438,8 @@
     },
     "calendar_hook": "What to Put First on Your Link in Bio Page",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null
+    "status": "queued",
+    "buffer_post_id": "6b24ca8d081fd37b14a5712e"
   },
   {
     "id": "dec20-ig-carousel",
@@ -499,8 +499,8 @@
       "2026-12-08-florist-peach-sky",
       "2026-12-08-link-hub-midnight"
     ],
-    "status": "made",
-    "buffer_post_id": null
+    "status": "queued",
+    "buffer_post_id": "6b24ca9653ff05cb2904e493"
   },
   {
     "id": "dec20-yt-slides",
@@ -526,8 +526,8 @@
     },
     "calendar_hook": "What goes first on your link page? (5 demo pages)",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null
+    "status": "queued",
+    "buffer_post_id": "6b24ca9c4242b7afb62d5ba9"
   },
   {
     "id": "dec20-ig-reel",
@@ -556,8 +556,8 @@
       "2026-12-08-link-hub-midnight",
       "2026-12-08-boutique-hotel-atelier"
     ],
-    "status": "made",
-    "buffer_post_id": null
+    "status": "queued",
+    "buffer_post_id": "6b24caa297d06a145ab164b7"
   },
   {
     "id": "dec20-yt-reel",
@@ -583,8 +583,9 @@
     },
     "calendar_hook": "One builder, 5 different looks (demo pages)",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null
+    "status": "failed",
+    "buffer_post_id": null,
+    "note": "Buffer create_post refused on 2026-12-18: \"Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.\" The 13:00 Short (dec20-yt-slides) took the day's only YouTube slot."
   },
   {
     "id": "dec20-pin-pm",
@@ -609,8 +610,8 @@
     },
     "calendar_hook": "Link in Bio Tip: Lead With One Link",
     "showcase": null,
-    "status": "made",
-    "buffer_post_id": null
+    "status": "queued",
+    "buffer_post_id": "6b24caab081fd37b14a57483"
   },
   {
     "id": "dec15-ig-motion-guess",
