@@ -18,7 +18,16 @@
   "alt": "Before: a plain link page of eleven grey buttons with vague labels like Click here and Link 2. After: a cream newspaper style ContentLinks page for Thimble Kitchen with the newest recipe photo on top and four clearly named links.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": null,
-    "instagram": null
+    "pinterest": {
+      "date": "2026-12-21",
+      "buffer_post_id": "6b261c29d0c4ec9f2a3cf96e",
+      "asset": "week3/pin-dec21-before-after.png",
+      "board": "Link in bio templates"
+    },
+    "instagram": {
+      "date": "2026-12-21",
+      "buffer_post_id": "6b261c1db69b913abba54763",
+      "asset": "week3/reel-dec21-fix-my-bio.mp4"
+    }
   }
 }

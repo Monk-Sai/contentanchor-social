@@ -24,8 +24,8 @@
   "showcase": [
    "2026-12-10-author-journal"
   ],
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b261c094d1fecd24a8bed18"
  },
  {
   "id": "dec21-ig-carousel",
@@ -74,8 +74,8 @@
   },
   "calendar_hook": "Holiday link page checklist: gift guide, sale link, away note",
   "showcase": null,
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b261c11d0c4ec9f2a3cf6d5"
  },
  {
   "id": "dec21-yt-slides",
@@ -101,8 +101,8 @@
   },
   "calendar_hook": "Holiday link page checklist: gift guide, sale link, away note",
   "showcase": null,
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b261c18b69b913abba545d9"
  },
  {
   "id": "dec21-ig-reel",
@@ -127,8 +127,8 @@
   "showcase": [
    "2026-12-10-social-links-gazette"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b261c1db69b913abba54763",
   "made_with": "motion-reel"
  },
  {
@@ -155,9 +155,10 @@
   },
   "calendar_hook": "Fix my bio: 11 vague buttons to 4 clear links (demo makeover)",
   "showcase": null,
-  "status": "made",
+  "status": "failed",
   "buffer_post_id": null,
-  "made_with": "motion-reel"
+  "made_with": "motion-reel",
+  "note": "Buffer create_post refused on 2026-12-19: \"Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.\" The 13:00 Short (dec21-yt-slides) took the day's only YouTube slot."
  },
  {
   "id": "dec21-pin-pm",
@@ -184,8 +185,8 @@
   "showcase": [
    "2026-12-10-social-links-gazette"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b261c29d0c4ec9f2a3cf96e",
   "made_with": "motion-reel"
  },
  {
