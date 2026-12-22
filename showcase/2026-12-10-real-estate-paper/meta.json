@@ -19,7 +19,12 @@
   "alt": "A clean white link page for Porch & Pine Homes, an Asheville real estate team, with a just listed farmhouse photo, a Book a showing button and a carousel of homes for sale.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": null,
+    "pinterest": {
+      "date": "2026-12-24",
+      "buffer_post_id": "6b2a10bfb3fbd43a63b90279",
+      "asset": "week3/pin-dec24-real-estate-paper.png",
+      "board": "Link in bio templates"
+    },
     "instagram": null
   }
 }

@@ -18,7 +18,24 @@
   "alt": "An electric blue link page for The Kettle Hour, a podcast, with a yellow kettle cover, the newest episode on a microphone photo and four places to listen.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": null,
-    "instagram": null
+    "pinterest": {
+      "date": "2026-12-23",
+      "buffer_post_id": "6b2a109e63db521ce1275791",
+      "asset": "week3/pin-dec23-podcast-cobalt.png",
+      "board": "Link in bio templates",
+      "more": [
+        {
+          "date": "2026-12-24",
+          "buffer_post_id": "6b2a10d98ce2727aa1251568",
+          "asset": "week3/pin-dec24-drowning-in-links.png",
+          "board": "Link in bio templates"
+        }
+      ]
+    },
+    "instagram": {
+      "date": "2026-12-24",
+      "buffer_post_id": "6b2a10d863db521ce127608a",
+      "asset": "week3/reel-dec24-drowning-in-links.mp4"
+    }
   }
 }

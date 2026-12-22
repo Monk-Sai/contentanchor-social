@@ -409,8 +409,8 @@
   "showcase": [
    "2026-12-10-podcast-cobalt"
   ],
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b2a109e63db521ce1275791"
  },
  {
   "id": "dec23-ig-carousel",
@@ -471,8 +471,8 @@
   "showcase": [
    "2026-12-10-creative-grid-variants"
   ],
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b2a10b0b3b57be55d21225f"
  },
  {
   "id": "dec23-yt-slides",
@@ -498,8 +498,8 @@
   },
   "calendar_hook": "Bento layout of the week: an illustrator's page, block by block",
   "showcase": null,
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b2a10b0b3fbd43a63b8f9cf"
  },
  {
   "id": "dec23-ig-reel",
@@ -525,8 +525,8 @@
    "2026-12-10-creative-grid-variants",
    "2026-12-10-creative-grid-editor"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b2a10b157f52dcb1101ce73",
   "made_with": "motion-reel"
  },
  {
@@ -553,9 +553,10 @@
   },
   "calendar_hook": "Which would you tap? Same page, 4 themes (demo page)",
   "showcase": null,
-  "status": "made",
+  "status": "failed",
   "buffer_post_id": null,
-  "made_with": "motion-reel"
+  "made_with": "motion-reel",
+  "note": "Buffer create_post refused on 2026-12-22: \"Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.\" The 13:00 Short (dec23-yt-slides) took the day's only YouTube slot."
  },
  {
   "id": "dec23-pin-pm",
@@ -582,8 +583,8 @@
   "showcase": [
    "2026-12-10-creative-grid-variants"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b2a10bf8ce2727aa1250e18",
   "made_with": "motion-reel"
  },
  {
@@ -611,8 +612,8 @@
   "showcase": [
    "2026-12-10-real-estate-paper"
   ],
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b2a10bfb3fbd43a63b90279"
  },
  {
   "id": "dec24-ig-carousel",
@@ -671,8 +672,8 @@
   },
   "calendar_hook": "Rename your link buttons: 6 vague labels and what to write instead",
   "showcase": null,
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b2a10d78ce2727aa12513db"
  },
  {
   "id": "dec24-yt-slides",
@@ -698,8 +699,8 @@
   },
   "calendar_hook": "Rename your link buttons: 6 vague labels and what to write instead",
   "showcase": null,
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b2a10d7b73269c56625c413"
  },
  {
   "id": "dec24-ig-reel",
@@ -724,8 +725,8 @@
   "showcase": [
    "2026-12-10-podcast-cobalt"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b2a10d863db521ce127608a",
   "made_with": "motion-reel"
  },
  {
@@ -752,9 +753,10 @@
   },
   "calendar_hook": "Mascot: drowning in 14 links, saved by one page",
   "showcase": null,
-  "status": "made",
+  "status": "failed",
   "buffer_post_id": null,
-  "made_with": "motion-reel"
+  "made_with": "motion-reel",
+  "note": "Buffer create_post refused on 2026-12-22: \"Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.\" The 13:00 Short (dec24-yt-slides) took the day's only YouTube slot."
  },
  {
   "id": "dec24-pin-pm",
@@ -781,8 +783,8 @@
   "showcase": [
    "2026-12-10-podcast-cobalt"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b2a10d98ce2727aa1251568",
   "made_with": "motion-reel"
  }
 ]
