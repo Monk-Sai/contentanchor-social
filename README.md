@@ -40,6 +40,7 @@ Reels and the 21:30 Pinterest pins are made with the Motion Reel plugin (skill `
 - Instagram @contentanchor channel `6b12fd1e8541f09ecb46b4bb`: posts at 18:30 IST. Carousels are `type: post`, videos `type: reel` with `shouldShareToFeed: true`.
 - YouTube "Content Anchor" channel `6b12fdb88541f09ecb46b9ee`: Shorts at 19:00 IST, `type: short`, `categoryId: 26`, `madeForKids: false`, title ends with `#shorts`.
 - Free plan: at most 10 scheduled posts per channel at a time.
+- YouTube takes only 1 post a day, and posts less than 24 h apart fail. So YouTube gets exactly one Short a day at 13:00 IST, in strict order: each free day goes to the oldest unposted YouTube item (status `made`, or `failed` on the daily limit), whatever its own date. A rolled item keeps its own `date` and gets `rescheduled_to: "YYYY-MM-DDT13:00"`. Since the makers make 2 Shorts a day, the wait grows by about one Short a day (Sai chose this on 23 Dec 2026).
 
 ## Two posts a day (from week of 21 Dec 2026)
 
