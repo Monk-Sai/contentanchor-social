@@ -110,7 +110,9 @@
     "calendar_hook": "What to put in your shop's link in bio",
     "showcase": null,
     "status": "queued",
-    "buffer_post_id": "6b22279d1052e0dcc41d9936"
+    "buffer_post_id": "6b2ba15bb205fc5c2e379721",
+    "note": "Buffer post 6b22279d1052e0dcc41d9936 errored at publish on 2026-12-18 (YouTube daily limit: it was less than 24 h after the 17 Dec 19:00 Short). Rolled forward to 2026-12-25 13:00 IST on 2026-12-23 (YouTube takes one post a day).",
+    "rescheduled_to": "2026-12-25T13:00"
   },
   {
     "id": "dec18-ig-reel",
@@ -162,9 +164,11 @@
     },
     "calendar_hook": "A salon link in bio, built for bookings",
     "showcase": null,
-    "status": "failed",
-    "buffer_post_id": null,
-    "note": "Buffer create_post refused on 2026-12-16: \"Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.\" The 13:00 Short (dec18-yt-slides) took the day's only YouTube slot."
+    "status": "queued",
+    "buffer_post_id": "6b2ba161bb9e79a598e762d6",
+    "note": "Rolled forward to 2026-12-26 13:00 IST on 2026-12-23 (YouTube takes one post a day).",
+    "previous_note": "Buffer create_post refused on 2026-12-16: \"Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.\" The 13:00 Short (dec18-yt-slides) took the day's only YouTube slot.",
+    "rescheduled_to": "2026-12-26T13:00"
   },
   {
     "id": "dec18-pin-pm",
@@ -385,9 +389,11 @@
     },
     "calendar_hook": "The 30-second weekly link page check",
     "showcase": null,
-    "status": "failed",
-    "buffer_post_id": null,
-    "note": "Buffer create_post refused on 2026-12-17: \"Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.\" The 13:00 Short (dec19-yt-slides) took the day's only YouTube slot."
+    "status": "queued",
+    "buffer_post_id": "6b2ba161f246ed45ed10304a",
+    "note": "Rolled forward to 2026-12-27 13:00 IST on 2026-12-23 (YouTube takes one post a day).",
+    "previous_note": "Buffer create_post refused on 2026-12-17: \"Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.\" The 13:00 Short (dec19-yt-slides) took the day's only YouTube slot.",
+    "rescheduled_to": "2026-12-27T13:00"
   },
   {
     "id": "dec19-pin-pm",
