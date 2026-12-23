@@ -13,5 +13,9 @@ Each folder holds `film.js`, `film.json`, `index.html`, `beats.json`, `lib/motio
 | `gift-guide` | Reel 22 Dec 18:30 (+ 19:00 Short), pin 22 Dec 21:30 | Five real block close-ups whip in one by one, then spring into a bento grid ("5 blocks. One gift guide."), then the real page scrolls |
 | `which-would-you-tap` | Reel 23 Dec 18:30 (+ 19:00 Short), pin 23 Dec 21:30 | "Which would you tap?" 2x2 of one page in 4 themes, spotlight each, "plot twist: same page", real editor clip switching the theme |
 | `drowning-in-links` | Reel 24 Dec 18:30 (+ 19:00 Short), pin 24 Dec 21:30 | Placeholder mascot (drawn in code) buried by 14 falling vague buttons, saved by a real demo page; 2 callouts |
+| `new-year-cleanup` | Reel 28 Dec 18:30 (+ 19:00 Short), pin 28 Dec 21:30 | Fix my bio, new year: a pile of 8 grey links gets stamped CUT, KEEP or MOVE UP into two bins, then the real Trattoria Pioggerella page with 2 callouts |
+| `click-check` | Reel 29 Dec 18:30 (+ 19:00 Short), pin 29 Dec 21:30 | "Which link actually gets clicked?" ? badges on the Linden & Lather page, then 3 if/then moves on real block crops (keep on top, rename or cut, move up), overview frame |
+| `blueprint-bento` | Reel 30 Dec 18:30 (+ 19:00 Short), pin 30 Dec 21:30 | Bento layout of the week: Wren Halvorsen's page as a blueprint; an orange build line turns each wireframe block into the real block while the camera scrolls; blueprint vs built side by side |
+| `bio-slot-machine` | Reel 31 Dec 18:30 (+ 19:00 Short), pins 31 Dec 08:30 and 21:30 | Two-reel slot machine lands 3 bio formulas; each pull slides up a real header (Linden & Lather, CometCozy, Wren Halvorsen); recap of all 3 |
 
 To reuse one: scaffold a new film with the skill, then copy `film.js` over the scaffolded one and change the content. Never overwrite a folder that has already been posted.

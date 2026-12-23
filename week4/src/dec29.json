@@ -1,0 +1,9 @@
+{"slides":[
+{"kind":"cover","theme":"dark","kicker":"Free tool demo","title":"Love a site's font? <span class='accent'>Find it in one hover.</span>","sub":"A free Font Detector for Chrome, for your 2027 brand look."},
+{"kind":"point","theme":"light","num":"1","title":"Add Font Detector to Chrome.","sub":"It's a free Chrome extension. Find it at contentanchor.com."},
+{"kind":"point","theme":"dark","num":"2","title":"Hover any text.","sub":"Point at a headline you like and see its font and size."},
+{"kind":"point","theme":"light","num":"3","title":"Keep two fonts, not five.","sub":"One for headlines, one for everything else. Write both down."},
+{"kind":"point","theme":"dark","num":"4","title":"Check the licence.","sub":"Many fonts are free to use, some aren't. Look it up before it goes on your brand."},
+{"kind":"point","theme":"light","num":"5","title":"Use them everywhere.","sub":"Link page, thumbnails, carousels. The same two fonts, every time."},
+{"kind":"cta","theme":"dark","kicker":"Free tool","title":"Font Detector, <span class='accent'>free for Chrome.</span>","sub":"Plus a free link page for your bio. Both at","cta":"contentanchor.com"}
+]}
