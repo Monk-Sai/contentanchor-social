@@ -589,9 +589,11 @@
     },
     "calendar_hook": "One builder, 5 different looks (demo pages)",
     "showcase": null,
-    "status": "failed",
-    "buffer_post_id": null,
-    "note": "Buffer create_post refused on 2026-12-18: \"Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.\" The 13:00 Short (dec20-yt-slides) took the day's only YouTube slot."
+    "status": "queued",
+    "buffer_post_id": "6b2f56a61190b2fe84e4a70a",
+    "rescheduled_to": "2026-12-28T13:00",
+    "previous_note": "Buffer create_post refused on 2026-12-18: \"Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.\" The 13:00 Short (dec20-yt-slides) took the day's only YouTube slot.",
+    "note": "Rolled forward to 2026-12-28 13:00 IST on 2026-12-26 (YouTube takes one post a day; oldest waiting Short gets the next free day)."
   },
   {
     "id": "dec20-pin-pm",

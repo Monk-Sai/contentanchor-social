@@ -24,8 +24,8 @@
   "showcase": [
    "2026-12-10-salon-mono"
   ],
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b2f56a53b7750b7eadb01f4"
  },
  {
   "id": "dec28-ig-carousel",
@@ -79,8 +79,8 @@
   },
   "calendar_hook": "Set up your 2027 link page in 5 steps",
   "showcase": null,
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b2f56a56a8dfd2bf71554c6"
  },
  {
   "id": "dec28-yt-slides",
@@ -132,8 +132,8 @@
   "showcase": [
    "2026-12-08-restaurant-gazette"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b2f56a520526577bba7a0be",
   "made_with": "motion-reel"
  },
  {
@@ -189,8 +189,8 @@
   "showcase": [
    "2026-12-08-restaurant-gazette"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b2f56a69150bd720a8ca464",
   "made_with": "motion-reel"
  },
  {

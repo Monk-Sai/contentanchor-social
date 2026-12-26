@@ -16,12 +16,20 @@
   "alt": "A cream newspaper style link page for a made-up Portland pasta trattoria, with a forkful of fresh tagliatelle, a red reserve button and photo cards of tonight's pasta with prices.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": {
-      "date": "2026-12-11",
-      "buffer_post_id": "6b17bf076c663397ef2d5049",
-      "asset": "week1/pin-dec11-restaurant-gazette.png",
-      "board": "Link in bio templates"
-    },
+    "pinterest": [
+      {
+        "date": "2026-12-11",
+        "buffer_post_id": "6b17bf076c663397ef2d5049",
+        "asset": "week1/pin-dec11-restaurant-gazette.png",
+        "board": "Link in bio templates"
+      },
+      {
+        "date": "2026-12-28",
+        "buffer_post_id": "6b2f56a69150bd720a8ca464",
+        "asset": "week4/pin-dec28-keep-cut-move-up.png",
+        "board": "Link in bio templates"
+      }
+    ],
     "instagram": [
       {
         "date": "2026-12-13",
@@ -37,6 +45,11 @@
         "date": "2026-12-20",
         "buffer_post_id": "6b24caa297d06a145ab164b7",
         "asset": "week2/reel-dec20-five-looks.mp4"
+      },
+      {
+        "date": "2026-12-28",
+        "buffer_post_id": "6b2f56a520526577bba7a0be",
+        "asset": "week4/reel-dec28-new-year-cleanup.mp4"
       }
     ]
   }

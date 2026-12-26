@@ -18,7 +18,12 @@
   "alt": "A black and white link page for Linden & Lather, a Pittsburgh barbershop, with a Book a chair button and a carousel of cuts with prices.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": null,
+    "pinterest": {
+      "date": "2026-12-28",
+      "buffer_post_id": "6b2f56a53b7750b7eadb01f4",
+      "asset": "week4/pin-dec28-salon-mono.png",
+      "board": "Link in bio templates"
+    },
     "instagram": null
   }
 }
