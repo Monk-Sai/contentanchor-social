@@ -1,0 +1,61 @@
+{
+"slides": [
+{
+"kind": "cover",
+"theme": "light",
+"kicker": "Demo page roundup",
+"title": "Same builder. <span class='accent'>6 looks.</span>",
+"sub": "Author, streamer, bakery, barber, dentist, realtor. Which one is you?"
+},
+{
+"kind": "point",
+"theme": "light",
+"num": "x",
+"title": "x",
+"sub": "x"
+},
+{
+"kind": "point",
+"theme": "light",
+"num": "x",
+"title": "x",
+"sub": "x"
+},
+{
+"kind": "point",
+"theme": "light",
+"num": "x",
+"title": "x",
+"sub": "x"
+},
+{
+"kind": "point",
+"theme": "light",
+"num": "x",
+"title": "x",
+"sub": "x"
+},
+{
+"kind": "point",
+"theme": "light",
+"num": "x",
+"title": "x",
+"sub": "x"
+},
+{
+"kind": "point",
+"theme": "light",
+"num": "x",
+"title": "x",
+"sub": "x"
+},
+{
+"kind": "cta",
+"theme": "dark",
+"kicker": "Pick a look",
+"title": "Then make it <span class='accent'>yours.</span>",
+"sub": "All demo pages for made-up businesses, built in ContentLinks. Build your link page free at",
+"cta": "contentanchor.com"
+}
+]
+}

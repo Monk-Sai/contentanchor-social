@@ -791,5 +791,639 @@
   "status": "made",
   "buffer_post_id": null,
   "made_with": "motion-reel"
+ },
+ {
+  "id": "jan01-ig-carousel",
+  "date": "2027-01-01",
+  "time": "12:30",
+  "platform": "instagram",
+  "channel_id": "6b12fd1e8541f09ecb46b4bb",
+  "text": "A dentist's link page that answers first.\n\nPatients ask the same things before they book. Put the answers on the page:\n\n1. Name, area and one line\n2. One big Book button\n3. Cards for first visits and kids\n4. Urgent? Call or text, one tap each\n5. Hours that say open now\n6. An FAQ for new patients\n7. A contact card they can save\n\nClove & Mint Dental is a demo page for a made-up clinic, built with the free Business Card template and Mint theme in ContentLinks.\n\nThe same layout works for any appointment business: salons, physios, vets, tutors.\n\nBuild yours free at contentanchor.com\n\n#linkinbio #dentalmarketing #smallbusinesstips #linkinbioideas #dentist",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week4/jan01-slide-01.png",
+    "alt": "Small business use case: a dentist's link page that answers first. 7 blocks that answer patients before they call. A phone shows the Clove & Mint Dental demo page for a made-up clinic."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan01-slide-02.png",
+    "alt": "1. Name, area, one line: Clove & Mint Dental, gentle family dentistry in Clintonville, Columbus."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan01-slide-03.png",
+    "alt": "2. One big Book button: a New patients welcome photo card, then a Book a cleaning button."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan01-slide-04.png",
+    "alt": "3. Answer the nervous ones: a First visit card (what to expect, and the forms) and a Kids' visits card (from the very first tooth)."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan01-slide-05.png",
+    "alt": "4. Urgent? Call or text: a Toothache card with same-day slots every weekday, Call us and Text us buttons, and a Payment plans card."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan01-slide-06.png",
+    "alt": "5. Hours that say open now: an office hours block with an Open now, closes 19:00 label and the hours for each day."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan01-slide-07.png",
+    "alt": "6. An FAQ for new patients: Do you take my insurance, I get nervous at the dentist, When should my child first come in, What if I chip a tooth."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan01-slide-08.png",
+    "alt": "7. Save our number: a contact card with a Save our number button."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan01-slide-09.png",
+    "alt": "Steal this layout: Book first, answer the rest. Clove & Mint Dental is a demo page for a made-up clinic. Build your own link page free at contentanchor.com."
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "post",
+    "shouldShareToFeed": true
+   }
+  },
+  "calendar_hook": "A dentist's link page that answers first, block by block",
+  "showcase": [
+   "2026-12-10-business-card-mint"
+  ],
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "jan01-yt-slides",
+  "date": "2027-01-01",
+  "time": "13:00",
+  "platform": "youtube",
+  "channel_id": "6b12fdb88541f09ecb46b9ee",
+  "text": "7 blocks for a dentist's link in bio page: name and one line, one big Book button, cards for first visits and kids, call and text for urgent cases, hours that say open now, an FAQ for new patients and a contact card. Clove & Mint Dental is a demo page for a made-up clinic, built with ContentLinks.\n\nBuild yours free: https://contentanchor.com",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week4/jan01-short-slides.mp4"
+   }
+  ],
+  "metadata": {
+   "youtube": {
+    "type": "short",
+    "title": "7 Blocks for a Dentist's Link in Bio Page #shorts",
+    "categoryId": "26",
+    "madeForKids": false,
+    "privacy": "public"
+   }
+  },
+  "calendar_hook": "7 blocks for a dentist's link page (slideshow)",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "jan01-ig-reel",
+  "date": "2027-01-01",
+  "time": "18:30",
+  "platform": "instagram",
+  "channel_id": "6b12fd1e8541f09ecb46b4bb",
+  "text": "5 questions this page answers before the phone rings.\n\nHow do I book? One tap.\nCan I bring my kid? Kids' visits card.\nToothache, today? Same-day slots.\nAre you open right now? Open now label.\nDo you take my insurance? In the FAQ.\n\nYour link page is your front desk. Answer it before they ask.\n\nClove & Mint Dental is a demo page for a made-up clinic, built with ContentLinks.\n\nWhat do your customers ask most?\n\n#linkinbio #smallbusiness #dentalmarketing #linkinbioideas #smallbusinesstips",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week4/reel-jan01-front-desk.mp4"
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  },
+  "calendar_hook": "5 questions this page answers before the phone rings (demo dental clinic)",
+  "showcase": [
+   "2026-12-10-business-card-mint"
+  ],
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "jan01-yt-reel",
+  "date": "2027-01-01",
+  "time": "19:00",
+  "platform": "youtube",
+  "channel_id": "6b12fdb88541f09ecb46b9ee",
+  "text": "5 questions a link page can answer before the phone rings: how to book, can I bring my kid, can you see me today, are you open now, do you take my insurance. Clove & Mint Dental is a demo page for a made-up clinic, built with ContentLinks.\n\nBuild your link page free: https://contentanchor.com",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week4/reel-jan01-front-desk.mp4"
+   }
+  ],
+  "metadata": {
+   "youtube": {
+    "type": "short",
+    "title": "5 Questions Your Link Page Should Answer Before the Phone Rings #shorts",
+    "categoryId": "26",
+    "madeForKids": false,
+    "privacy": "public"
+   }
+  },
+  "calendar_hook": "5 questions this page answers before the phone rings (demo dental clinic)",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "jan01-pin-am",
+  "date": "2027-01-01",
+  "time": "08:30",
+  "platform": "pinterest",
+  "channel_id": "6b1485ce8541f09ecb5ccfab",
+  "text": "Link in bio ideas for dentists and clinics: answer the 5 questions patients ask before they call. How to book, kids' visits, same-day slots, open now, insurance. Demo page for a made-up dental clinic.",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week4/pin-jan01-five-questions.png",
+    "alt": "Headline: 5 questions this page answers before the phone rings. Message bubbles saying Are you open?, Insurance?, Can I bring my kid? and How do I book? float over the Clove & Mint Dental link page, a demo page for a made-up dental clinic."
+   }
+  ],
+  "metadata": {
+   "pinterest": {
+    "title": "Link in Bio Ideas for Dentists: 5 Questions to Answer Before They Call",
+    "url": "https://contentanchor.com/demo-clove-and-mint",
+    "boardServiceId": "962785295279754113"
+   }
+  },
+  "calendar_hook": "Link in Bio Ideas for Dentists: 5 Questions to Answer Before They Call",
+  "showcase": [
+   "2026-12-10-business-card-mint"
+  ],
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "jan01-pin-pm",
+  "date": "2027-01-01",
+  "time": "21:30",
+  "platform": "pinterest",
+  "channel_id": "6b1485ce8541f09ecb5ccfab",
+  "text": "Dental office link in bio idea: a link page that works like a front desk. Book button, kids' visits, same-day slots, open now hours and an insurance FAQ, mapped on one page. Demo page for a made-up clinic.",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week4/pin-jan01-front-desk.png",
+    "alt": "Infographic: Your link page is your front desk. Five numbered questions, How do I book?, Can I bring my kid?, Toothache. Today?, Open right now? and Insurance?, each with a line to the block that answers it on the full Clove & Mint Dental demo page for a made-up clinic."
+   }
+  ],
+  "metadata": {
+   "pinterest": {
+    "title": "Dental Office Link in Bio Ideas: Your Link Page Is Your Front Desk",
+    "url": "https://contentanchor.com/demo-clove-and-mint",
+    "boardServiceId": "962785295279754113"
+   }
+  },
+  "calendar_hook": "Dental Office Link in Bio Ideas: Your Link Page Is Your Front Desk",
+  "showcase": [
+   "2026-12-10-business-card-mint"
+  ],
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "jan02-ig-carousel",
+  "date": "2027-01-02",
+  "time": "12:30",
+  "platform": "instagram",
+  "channel_id": "6b12fd1e8541f09ecb46b4bb",
+  "text": "8 free tools to bookmark for 2027:\n\n1. Video Compressor: shrink a big video in your browser\n2. QR Code Maker: a code for your counter, menu or event\n3. Unlock a PDF you own\n4. Number your PDF pages\n5. Summarise a long PDF\n6. Meta Title Generator: page titles that get clicked\n7. SVG Editor: tweak icons and logos\n8. Font Detector: a free Chrome extension that shows any site's font\n\nSave this for the next time you need one. All free at contentanchor.com, plus a free link page for your bio.\n\n#freetools #creatortools #contentcreator #smallbusiness #productivity",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week4/jan02-slide-01.png",
+    "alt": "Free tools for creators: 8 free tools to bookmark for 2027. Jobs you'll do this year, no software to buy."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan02-slide-02.png",
+    "alt": "1. Video Compressor: shrink a big video right in your browser. Your file never leaves your device."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan02-slide-03.png",
+    "alt": "2. QR Code Maker: paste your link, get a QR code for your counter, menu or event."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan02-slide-04.png",
+    "alt": "3. Unlock a PDF: unlock a PDF you own so you can work with it again."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan02-slide-05.png",
+    "alt": "4. Number your PDF pages: add page numbers to a PDF before you send your media kit or guide."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan02-slide-06.png",
+    "alt": "5. Summarise a long PDF: get the gist of a long document before you read it all."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan02-slide-07.png",
+    "alt": "6. Meta Title Generator: write page titles that get clicked in Google."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan02-slide-08.png",
+    "alt": "7. SVG Editor: tweak icons and logos without opening design software."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan02-slide-09.png",
+    "alt": "8. Font Detector: hover any text on a website to see its font and size. A free Chrome extension."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan02-slide-10.png",
+    "alt": "Save this for January. All free, all in one place, plus a free link page for your bio. contentanchor.com"
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "post",
+    "shouldShareToFeed": true
+   }
+  },
+  "calendar_hook": "12 free tools for creators in 2027",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "jan02-yt-slides",
+  "date": "2027-01-02",
+  "time": "13:00",
+  "platform": "youtube",
+  "channel_id": "6b12fdb88541f09ecb46b9ee",
+  "text": "8 free tools to bookmark for 2027: Video Compressor, QR Code Maker, unlock a PDF, number PDF pages, summarise a long PDF, Meta Title Generator, SVG Editor and the Font Detector Chrome extension.\n\nAll free: https://contentanchor.com",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week4/jan02-short-slides.mp4"
+   }
+  ],
+  "metadata": {
+   "youtube": {
+    "type": "short",
+    "title": "8 Free Tools for Creators to Bookmark for 2027 #shorts",
+    "categoryId": "26",
+    "madeForKids": false,
+    "privacy": "public"
+   }
+  },
+  "calendar_hook": "8 free tools to bookmark for 2027 (slideshow)",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "jan02-ig-reel",
+  "date": "2027-01-02",
+  "time": "18:30",
+  "platform": "instagram",
+  "channel_id": "6b12fd1e8541f09ecb46b4bb",
+  "text": "Play along: can you find these 4 things in 3 seconds?\n\n1. What they do\n2. What's new\n3. How to book\n4. How to reach them\n\nSave this checklist and test your own link page tonight. If one takes longer than 3 seconds, move it up.\n\nPorch & Pine Homes is a demo page for a made-up real estate team, built with the free Real Estate template and Paper theme in ContentLinks.\n\n#linkinbio #linkinbioideas #realestatemarketing #smallbusinesstips #creatortips",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week4/reel-jan02-three-second-checklist.mp4"
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  },
+  "calendar_hook": "The 3-second checklist: find these 4 on a link page (demo realtor)",
+  "showcase": [
+   "2026-12-10-real-estate-paper"
+  ],
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "jan02-yt-reel",
+  "date": "2027-01-02",
+  "time": "19:00",
+  "platform": "youtube",
+  "channel_id": "6b12fdb88541f09ecb46b9ee",
+  "text": "Play along: find what they do, what's new, how to book and how to reach them on this link page in 3 seconds. Then save the checklist and test your own page. Porch & Pine Homes is a demo page for a made-up real estate team, built with ContentLinks.\n\nBuild yours free: https://contentanchor.com",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week4/reel-jan02-three-second-checklist.mp4"
+   }
+  ],
+  "metadata": {
+   "youtube": {
+    "type": "short",
+    "title": "The 3-Second Link in Bio Checklist: Can You Find These 4? #shorts",
+    "categoryId": "26",
+    "madeForKids": false,
+    "privacy": "public"
+   }
+  },
+  "calendar_hook": "The 3-second checklist: find these 4 on a link page (demo realtor)",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "jan02-pin-am",
+  "date": "2027-01-02",
+  "time": "08:30",
+  "platform": "pinterest",
+  "channel_id": "6b1485ce8541f09ecb5ccfab",
+  "text": "Link in bio ideas for realtors: a stranger should find what you do, what's new, how to book a showing and how to reach you in 3 seconds. Real estate link page example. Demo page for a made-up team.",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week4/pin-jan02-find-these-4.png",
+    "alt": "Find these 4 in 3 seconds: a ticked checklist, What they do, What's new, How to book, How to reach them, next to the Porch & Pine Homes link page with each answer outlined and numbered. A demo page for a made-up realtor."
+   }
+  ],
+  "metadata": {
+   "pinterest": {
+    "title": "Link in Bio Ideas for Realtors: Find These 4 Things in 3 Seconds",
+    "url": "https://contentanchor.com/demo-porch-and-pine",
+    "boardServiceId": "962785295279754113"
+   }
+  },
+  "calendar_hook": "Link in Bio Ideas for Realtors: Find These 4 Things in 3 Seconds",
+  "showcase": [
+   "2026-12-10-real-estate-paper"
+  ],
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "jan02-pin-pm",
+  "date": "2027-01-02",
+  "time": "21:30",
+  "platform": "pinterest",
+  "channel_id": "6b1485ce8541f09ecb5ccfab",
+  "text": "Link in bio checklist to save: what you do, what's new, how to book and how to reach you, all on the first screen of your link page. If one takes longer than 3 seconds, move it up. Link page ideas for small business.",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week4/pin-jan02-three-second-checklist.png",
+    "alt": "Save this: the 3-second checklist. Four ticked rows: What you do, What's new, How to book, How to reach you. Underneath: On the first screen of your page? If one takes longer, move it up."
+   }
+  ],
+  "metadata": {
+   "pinterest": {
+    "title": "Link in Bio Checklist: 4 Things to Put on Your Link Page First",
+    "url": "https://contentanchor.com/link-in-bio-tool",
+    "boardServiceId": "962785295279754113"
+   }
+  },
+  "calendar_hook": "Link in Bio Checklist: 4 Things to Put on Your Link Page First",
+  "showcase": [
+   "2026-12-10-real-estate-paper"
+  ],
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "jan03-ig-carousel",
+  "date": "2027-01-03",
+  "time": "12:30",
+  "platform": "instagram",
+  "channel_id": "6b12fd1e8541f09ecb46b4bb",
+  "text": "Same builder. 6 looks.\n\nAn author, a streamer, a bakery, a barber, a dentist and a realtor. Six demo pages for made-up businesses, all built in ContentLinks:\n\nOdessa Vane: Author template, Journal theme\nCometCozy: Streamer template, Arcade theme\nMorning Fold: Shop Pro template, Linen theme\nLinden & Lather: Salon template, Mono theme\nClove & Mint Dental: Business Card template, Mint theme\nPorch & Pine Homes: Real Estate template, Paper theme\n\nWhich one is closest to you?\n\nBuild yours free at contentanchor.com\n\n#linkinbio #linkinbioideas #bentolayout #smallbusiness #contentcreator",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week4/jan03-slide-01.png",
+    "alt": "Demo page roundup: Same builder. 6 looks. Author, streamer, bakery, barber, dentist, realtor. Which one is you?"
+   },
+   {
+    "type": "image",
+    "path": "week4/jan03-slide-02.png",
+    "alt": "Odessa Vane, a demo page for a made-up novelist: Author template, Journal theme, Premium. Cream and amber, with fanned book pages and her new book for sale."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan03-slide-03.png",
+    "alt": "CometCozy, a demo page for a made-up streamer: Streamer template, Arcade theme, Premium. Dark arcade style with a pixel art comet and a live schedule."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan03-slide-04.png",
+    "alt": "Morning Fold, a demo page for a made-up bakery: Shop Pro template, Linen theme, Premium. A croissant photo header, a pre-order button and product cards."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan03-slide-05.png",
+    "alt": "Linden & Lather, a demo page for a made-up barbershop: Salon template, Mono theme, free. Black and white with a Book a chair button and a carousel of cuts."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan03-slide-06.png",
+    "alt": "Clove & Mint Dental, a demo page for a made-up clinic: Business Card template, Mint theme, free. Mint green with a Book a cleaning button."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan03-slide-07.png",
+    "alt": "Porch & Pine Homes, a demo page for a made-up real estate team: Real Estate template, Paper theme, free. A just listed farmhouse and a Book a showing button."
+   },
+   {
+    "type": "image",
+    "path": "week4/jan03-slide-08.png",
+    "alt": "Pick a look, then make it yours. All demo pages for made-up businesses, built in ContentLinks. Build your link page free at contentanchor.com."
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "post",
+    "shouldShareToFeed": true
+   }
+  },
+  "calendar_hook": "Same builder, 6 looks (demo pages)",
+  "showcase": [
+   "2026-12-10-author-journal",
+   "2026-12-10-streamer-arcade",
+   "2026-12-10-shop-pro-linen",
+   "2026-12-10-salon-mono",
+   "2026-12-10-business-card-mint",
+   "2026-12-10-real-estate-paper"
+  ],
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "jan03-yt-slides",
+  "date": "2027-01-03",
+  "time": "13:00",
+  "platform": "youtube",
+  "channel_id": "6b12fdb88541f09ecb46b9ee",
+  "text": "One link page builder, 6 different looks: an author, a streamer, a bakery, a barber, a dentist and a realtor. All demo pages for made-up businesses, built with ContentLinks.\n\nBuild yours free: https://contentanchor.com",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week4/jan03-short-slides.mp4"
+   }
+  ],
+  "metadata": {
+   "youtube": {
+    "type": "short",
+    "title": "Same Link Page Builder, 6 Different Looks #shorts",
+    "categoryId": "26",
+    "madeForKids": false,
+    "privacy": "public"
+   }
+  },
+  "calendar_hook": "Same builder, 6 looks (slideshow)",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null
+ },
+ {
+  "id": "jan03-ig-reel",
+  "date": "2027-01-03",
+  "time": "18:30",
+  "platform": "instagram",
+  "channel_id": "6b12fd1e8541f09ecb46b4bb",
+  "text": "Guess the business from one detail.\n\nFanned book pages. A pixel comet. A croissant. A barber's chair. Pick an answer before the page appears.\n\nThen the payoff: 6 businesses, one builder.\n\nAll demo pages for made-up businesses, built in ContentLinks.\n\nHow many did you get?\n\n#linkinbio #linkinbioideas #smallbusiness #contentcreator #bentolayout",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week4/reel-jan03-guess-the-look.mp4"
+   }
+  ],
+  "metadata": {
+   "instagram": {
+    "type": "reel",
+    "shouldShareToFeed": true
+   }
+  },
+  "calendar_hook": "Guess the business from one detail: 6 demo pages",
+  "showcase": [
+   "2026-12-10-author-journal",
+   "2026-12-10-streamer-arcade",
+   "2026-12-10-shop-pro-linen",
+   "2026-12-10-salon-mono",
+   "2026-12-10-business-card-mint",
+   "2026-12-10-real-estate-paper"
+  ],
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "jan03-yt-reel",
+  "date": "2027-01-03",
+  "time": "19:00",
+  "platform": "youtube",
+  "channel_id": "6b12fdb88541f09ecb46b9ee",
+  "text": "Guess the business from one close-up, then see the whole link page: an author, a streamer, a bakery and a barber, then a dentist and a realtor. 6 businesses, one builder. All demo pages for made-up businesses, built with ContentLinks.\n\nBuild yours free: https://contentanchor.com",
+  "assets": [
+   {
+    "type": "video",
+    "path": "week4/reel-jan03-guess-the-look.mp4"
+   }
+  ],
+  "metadata": {
+   "youtube": {
+    "type": "short",
+    "title": "Guess the Business From One Detail (6 Link Pages) #shorts",
+    "categoryId": "26",
+    "madeForKids": false,
+    "privacy": "public"
+   }
+  },
+  "calendar_hook": "Guess the business from one detail: 6 demo pages",
+  "showcase": null,
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "jan03-pin-am",
+  "date": "2027-01-03",
+  "time": "08:30",
+  "platform": "pinterest",
+  "channel_id": "6b1485ce8541f09ecb5ccfab",
+  "text": "Guess the business from one detail: fanned book pages. Florist, author or hotel? Tap to see the full link page. Link in bio ideas for authors and writers. Demo page for a made-up novelist, built in ContentLinks.",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week4/pin-jan03-guess-the-business.png",
+    "alt": "Guess the business: a close-up of fanned book pages with three answers to pick from, Florist, Author and Hotel. Caption: Tap for the answer, a demo page for a made-up business."
+   }
+  ],
+  "metadata": {
+   "pinterest": {
+    "title": "Link in Bio Ideas for Authors: Guess the Business From One Detail",
+    "url": "https://contentanchor.com/demo-odessa-vane",
+    "boardServiceId": "962785295279754113"
+   }
+  },
+  "calendar_hook": "Link in Bio Ideas for Authors: Guess the Business From One Detail",
+  "showcase": [
+   "2026-12-10-author-journal"
+  ],
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
+ },
+ {
+  "id": "jan03-pin-pm",
+  "date": "2027-01-03",
+  "time": "21:30",
+  "platform": "pinterest",
+  "channel_id": "6b1485ce8541f09ecb5ccfab",
+  "text": "6 link in bio ideas from one builder: an author, a streamer, a bakery, a barber, a dentist and a realtor. One page website ideas and link page layouts to copy. Demo pages for made-up businesses, built in ContentLinks.",
+  "assets": [
+   {
+    "type": "image",
+    "path": "week4/pin-jan03-six-looks.png",
+    "alt": "6 businesses. One builder. A grid of six link pages tagged Author, Streamer, Bakery, Barber, Dentist and Realtor: Odessa Vane, CometCozy, Morning Fold, Linden & Lather, Clove & Mint Dental and Porch & Pine Homes, all demo pages for made-up businesses."
+   }
+  ],
+  "metadata": {
+   "pinterest": {
+    "title": "Link in Bio Ideas: 6 Link Page Layouts for Small Business and Creators",
+    "url": "https://contentanchor.com/link-in-bio-tool",
+    "boardServiceId": "962785295279754113"
+   }
+  },
+  "calendar_hook": "Link in Bio Ideas: 6 Link Page Layouts for Small Business and Creators",
+  "showcase": [
+   "2026-12-10-author-journal",
+   "2026-12-10-streamer-arcade",
+   "2026-12-10-shop-pro-linen",
+   "2026-12-10-salon-mono",
+   "2026-12-10-business-card-mint",
+   "2026-12-10-real-estate-paper"
+  ],
+  "status": "made",
+  "buffer_post_id": null,
+  "made_with": "motion-reel"
  }
 ]

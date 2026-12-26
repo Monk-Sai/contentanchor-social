@@ -18,4 +18,8 @@ Each folder holds `film.js`, `film.json`, `index.html`, `beats.json`, `lib/motio
 | `blueprint-bento` | Reel 30 Dec 18:30 (+ 19:00 Short), pin 30 Dec 21:30 | Bento layout of the week: Wren Halvorsen's page as a blueprint; an orange build line turns each wireframe block into the real block while the camera scrolls; blueprint vs built side by side |
 | `bio-slot-machine` | Reel 31 Dec 18:30 (+ 19:00 Short), pins 31 Dec 08:30 and 21:30 | Two-reel slot machine lands 3 bio formulas; each pull slides up a real header (Linden & Lather, CometCozy, Wren Halvorsen); recap of all 3 |
 
+| `front-desk` | Reel 1 Jan 18:30 (+ 19:00 Short), pins 1 Jan 08:30 and 21:30 | Small business: 5 patient questions pop up as message bubbles; the camera finds the block on the Clove & Mint Dental page that answers each; pulls back to "your link page is your front desk" |
+| `three-second-checklist` | Reel 2 Jan 18:30 (+ 19:00 Short), pins 2 Jan 08:30 and 21:30 | Play along: find 4 things on the Porch & Pine Homes page in 3 seconds, numbered boxes land, camera proves each, then the saveable checklist |
+| `guess-the-look` | Reel 3 Jan 18:30 (+ 19:00 Short), pins 3 Jan 08:30 and 21:30 | Guess the business from one close-up with 3 answers to pick (author, streamer, bakery, barber), then "6 businesses. One builder." grid with niche tags |
+
 To reuse one: scaffold a new film with the skill, then copy `film.js` over the scaffolded one and change the content. Never overwrite a folder that has already been posted.
