@@ -218,8 +218,8 @@
   "showcase": [
    "2026-12-10-shop-pro-linen"
   ],
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b30a83a37f76de5f0c8c3b9"
  },
  {
   "id": "dec29-ig-carousel",
@@ -273,8 +273,8 @@
   },
   "calendar_hook": "Find any website's font in one hover (free Font Detector)",
   "showcase": null,
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b30a83b7c55a0d3257c05d9"
  },
  {
   "id": "dec29-yt-slides",
@@ -326,8 +326,8 @@
   "showcase": [
    "2026-12-10-salon-mono"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b30a83b7c55a0d3257c05f3",
   "made_with": "motion-reel"
  },
  {
@@ -383,8 +383,8 @@
   "showcase": [
    "2026-12-10-salon-mono"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b30a83c3b7750b7ea521da3",
   "made_with": "motion-reel"
  },
  {
