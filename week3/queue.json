@@ -298,8 +298,10 @@
   },
   "calendar_hook": "Print one QR code, update it all season (free QR Code Maker)",
   "showcase": null,
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b31f9b77b4f623d92c94618",
+  "rescheduled_to": "2026-12-30T13:00",
+  "note": "Rolled forward to 2026-12-30 13:00 IST on 2026-12-28 (YouTube takes one post a day; oldest waiting Short gets the next free day)."
  },
  {
   "id": "dec22-ig-reel",

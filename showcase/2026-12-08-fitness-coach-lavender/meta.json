@@ -16,16 +16,36 @@
   "alt": "A lilac link-in-bio page for a made-up San Diego strength coach, with an orange kettlebell header, a violet heading and two coaching plan cards with prices.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": {
-      "date": "2026-12-16",
-      "buffer_post_id": "6b17bf0a6c663397ef2d5158",
-      "asset": "week2/pin-dec16-fitness-coach-lavender.png",
-      "board": "Link in bio templates"
-    },
-    "instagram": {
-      "date": "2026-12-13",
-      "buffer_post_id": "6b17bd616b08eb5005fd377e",
-      "asset": "week1/dec13-slide-01..10.png"
-    }
+    "pinterest": [
+      {
+        "date": "2026-12-16",
+        "buffer_post_id": "6b17bf0a6c663397ef2d5158",
+        "asset": "week2/pin-dec16-fitness-coach-lavender.png",
+        "board": "Link in bio templates"
+      },
+      {
+        "date": "2026-12-30",
+        "buffer_post_id": "6b31f9b7ff2c8162dab9f6ce",
+        "asset": "week4/pin-dec30-blueprint-vs-built.png",
+        "board": "Link in bio templates"
+      }
+    ],
+    "instagram": [
+      {
+        "date": "2026-12-13",
+        "buffer_post_id": "6b17bd616b08eb5005fd377e",
+        "asset": "week1/dec13-slide-01..10.png"
+      },
+      {
+        "date": "2026-12-30",
+        "buffer_post_id": "6b31f9b665381f754b8c8e0e",
+        "asset": "week4/dec30-slide-01..09.png"
+      },
+      {
+        "date": "2026-12-30",
+        "buffer_post_id": "6b31f9b7463a1e3678bc1859",
+        "asset": "week4/reel-dec30-blueprint-bento.mp4"
+      }
+    ]
   }
 }

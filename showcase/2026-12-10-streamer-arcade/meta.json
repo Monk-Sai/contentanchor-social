@@ -19,7 +19,12 @@
   "alt": "A dark arcade style link page for CometCozy, a cozy games streamer, with a pixel art comet over a cabin, a live schedule and a pastel mug for sale.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": null,
+    "pinterest": {
+      "date": "2026-12-30",
+      "buffer_post_id": "6b31f9b6da623337d278c0f0",
+      "asset": "week4/pin-dec30-streamer-arcade.png",
+      "board": "Link in bio templates"
+    },
     "instagram": null
   }
 }

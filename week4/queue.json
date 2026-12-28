@@ -412,8 +412,8 @@
   "showcase": [
    "2026-12-10-streamer-arcade"
   ],
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b31f9b6da623337d278c0f0"
  },
  {
   "id": "dec30-ig-carousel",
@@ -479,8 +479,8 @@
   "showcase": [
    "2026-12-08-fitness-coach-lavender"
   ],
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b31f9b665381f754b8c8e0e"
  },
  {
   "id": "dec30-yt-slides",
@@ -532,8 +532,8 @@
   "showcase": [
    "2026-12-08-fitness-coach-lavender"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b31f9b7463a1e3678bc1859",
   "made_with": "motion-reel"
  },
  {
@@ -589,8 +589,8 @@
   "showcase": [
    "2026-12-08-fitness-coach-lavender"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b31f9b7ff2c8162dab9f6ce",
   "made_with": "motion-reel"
  },
  {
