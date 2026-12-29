@@ -618,8 +618,8 @@
   "showcase": [
    "2026-12-10-streamer-arcade"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b334b2cf01cea63a0d91f82",
   "made_with": "motion-reel"
  },
  {
@@ -674,8 +674,8 @@
   },
   "calendar_hook": "New year, new bio: 5 bios to fill in",
   "showcase": null,
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b334b2d2e0f5d2fa059660d"
  },
  {
   "id": "dec31-yt-slides",
@@ -729,8 +729,8 @@
    "2026-12-10-streamer-arcade",
    "2026-12-08-fitness-coach-lavender"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b334b2d4d86a6890ebdfe86",
   "made_with": "motion-reel"
  },
  {
@@ -788,8 +788,8 @@
    "2026-12-10-streamer-arcade",
    "2026-12-08-fitness-coach-lavender"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b334b2e5a6ad1030a253d26",
   "made_with": "motion-reel"
  },
  {

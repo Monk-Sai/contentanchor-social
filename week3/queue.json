@@ -355,9 +355,10 @@
   },
   "calendar_hook": "Turn your link page into a holiday gift guide in 30 seconds",
   "showcase": null,
-  "status": "made",
+  "status": "failed",
   "buffer_post_id": null,
-  "made_with": "motion-reel"
+  "made_with": "motion-reel",
+  "note": "Buffer create_post refused on 2026-12-29 for 2026-12-31 13:00 IST (tried twice): \"Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.\" Still waiting for the next free YouTube day."
  },
  {
   "id": "dec22-pin-pm",
