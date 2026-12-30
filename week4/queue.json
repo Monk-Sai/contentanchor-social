@@ -856,8 +856,8 @@
   "showcase": [
    "2026-12-10-business-card-mint"
   ],
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b349ce2f825697b229cbfc7"
  },
  {
   "id": "jan01-yt-slides",
@@ -909,8 +909,8 @@
   "showcase": [
    "2026-12-10-business-card-mint"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b349ce2ee76f8b08e52d088",
   "made_with": "motion-reel"
  },
  {
@@ -966,8 +966,8 @@
   "showcase": [
    "2026-12-10-business-card-mint"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b349ce283506ddadd1be3eb",
   "made_with": "motion-reel"
  },
  {
@@ -995,8 +995,8 @@
   "showcase": [
    "2026-12-10-business-card-mint"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b349ce3131484acae589ae1",
   "made_with": "motion-reel"
  },
  {

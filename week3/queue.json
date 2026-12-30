@@ -155,12 +155,12 @@
   },
   "calendar_hook": "Fix my bio: 11 vague buttons to 4 clear links (demo makeover)",
   "showcase": null,
-  "status": "queued",
+  "status": "failed",
   "buffer_post_id": "6b30a83b6a8dfd2bf78d15ae",
   "made_with": "motion-reel",
   "rescheduled_to": "2026-12-29T13:00",
-  "previous_note": "Buffer create_post refused on 2026-12-19: \"Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.\" The 13:00 Short (dec21-yt-slides) took the day's only YouTube slot.",
-  "note": "Rolled forward to 2026-12-29 13:00 IST on 2026-12-27 (YouTube takes one post a day; oldest waiting Short gets the next free day)."
+  "previous_note": "Rolled forward to 2026-12-29 13:00 IST on 2026-12-27 (YouTube takes one post a day; oldest waiting Short gets the next free day).",
+  "note": "Buffer post 6b30a83b6a8dfd2bf78d15ae errored at publish on 2026-12-29 13:00 IST: \"This post would go over this channel's daily posting limit, so it wasn't published.\" Found by the daily queuer on 2026-12-30; re-queue for 2026-12-31 13:00 IST refused twice by create_post: \"Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.\" Still waiting (oldest YouTube item)."
  },
  {
   "id": "dec21-pin-pm",
@@ -358,7 +358,8 @@
   "status": "failed",
   "buffer_post_id": null,
   "made_with": "motion-reel",
-  "note": "Buffer create_post refused on 2026-12-29 for 2026-12-31 13:00 IST (tried twice): \"Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.\" Still waiting for the next free YouTube day."
+  "note": "Buffer create_post refused on 2026-12-30 for 2027-01-01 13:00 IST: \"Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.\" Earlier refusal was the YouTube daily posting limit; still waiting for the next free YouTube day.",
+  "previous_note": "Buffer create_post refused on 2026-12-29 for 2026-12-31 13:00 IST (tried twice): \"Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.\" Still waiting for the next free YouTube day."
  },
  {
   "id": "dec22-pin-pm",
