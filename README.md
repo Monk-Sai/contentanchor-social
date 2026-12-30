@@ -40,6 +40,7 @@ Reels and the 21:30 Pinterest pins are made with the Motion Reel plugin (skill `
 - Instagram @contentanchor channel `6b12fd1e8541f09ecb46b4bb`: posts at 18:30 IST. Carousels are `type: post`, videos `type: reel` with `shouldShareToFeed: true`.
 - YouTube "Content Anchor" channel `6b12fdb88541f09ecb46b9ee`: Shorts at 19:00 IST, `type: short`, `categoryId: 26`, `madeForKids: false`, title ends with `#shorts`.
 - Free plan: at most 10 scheduled posts per channel at a time.
+- **YouTube is paused (Sai, 30 Dec 2026).** Buffer's Free plan stopped publishing to YouTube: posts fail at publish on the "daily posting limit" even with nothing else sent that day, and create_post refuses with "Automatic publishing to YouTube is not available on the Free plan right now". The daily queuer no longer queues YouTube. The makers keep making Shorts; they wait in queue.json (status `made`, or `failed` on the daily limit) until Sai upgrades Buffer or chooses another way to post them. The rule below applies again once YouTube is resumed.
 - YouTube takes only 1 post a day, and posts less than 24 h apart fail. So YouTube gets exactly one Short a day at 13:00 IST, in strict order: each free day goes to the oldest unposted YouTube item (status `made`, or `failed` on the daily limit), whatever its own date. A rolled item keeps its own `date` and gets `rescheduled_to: "YYYY-MM-DDT13:00"`. Since the makers make 2 Shorts a day, the wait grows by about one Short a day (Sai chose this on 23 Dec 2026).
 
 ## Two posts a day (from week of 21 Dec 2026)
