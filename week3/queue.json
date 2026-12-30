@@ -298,10 +298,11 @@
   },
   "calendar_hook": "Print one QR code, update it all season (free QR Code Maker)",
   "showcase": null,
-  "status": "queued",
+  "status": "failed",
   "buffer_post_id": "6b31f9b77b4f623d92c94618",
   "rescheduled_to": "2026-12-30T13:00",
-  "note": "Rolled forward to 2026-12-30 13:00 IST on 2026-12-28 (YouTube takes one post a day; oldest waiting Short gets the next free day)."
+  "note": "Buffer post 6b31f9b77b4f623d92c94618 errored at publish on 2026-12-30 13:00 IST: \"This post would go over this channel's daily posting limit, so it wasn't published.\" No other YouTube post went out on 29 or 30 Dec, so this is not the 24-hour spacing; Buffer is also refusing new automatic YouTube posts on the Free plan. Still waiting.",
+  "previous_note": "Rolled forward to 2026-12-30 13:00 IST on 2026-12-28 (YouTube takes one post a day; oldest waiting Short gets the next free day)."
  },
  {
   "id": "dec22-ig-reel",
