@@ -1066,8 +1066,8 @@
   },
   "calendar_hook": "12 free tools for creators in 2027",
   "showcase": null,
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b35ee2f897ea29066e64d66"
  },
  {
   "id": "jan02-yt-slides",
@@ -1119,8 +1119,8 @@
   "showcase": [
    "2026-12-10-real-estate-paper"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b35ee2f066df54c82e6f7a5",
   "made_with": "motion-reel"
  },
  {
@@ -1176,8 +1176,8 @@
   "showcase": [
    "2026-12-10-real-estate-paper"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b35ee2e2d966fc1e3042947",
   "made_with": "motion-reel"
  },
  {
@@ -1205,8 +1205,8 @@
   "showcase": [
    "2026-12-10-real-estate-paper"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b35ee30066df54c82e6f7a6",
   "made_with": "motion-reel"
  },
  {
