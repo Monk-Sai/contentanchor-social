@@ -37,12 +37,30 @@
         "buffer_post_id": "6b334b2e5a6ad1030a253d26",
         "asset": "week4/pin-dec31-bio-formulas.png",
         "board": "Link in bio templates"
+      },
+      {
+        "date": "2027-01-03",
+        "buffer_post_id": "6b373fb35871fb99d540dbc7",
+        "asset": "week4/pin-jan03-six-looks.png",
+        "board": "Link in bio templates"
       }
     ],
-    "instagram": {
-      "date": "2026-12-31",
-      "buffer_post_id": "6b334b2d4d86a6890ebdfe86",
-      "asset": "week4/reel-dec31-bio-formulas.mp4"
-    }
+    "instagram": [
+      {
+        "date": "2026-12-31",
+        "buffer_post_id": "6b334b2d4d86a6890ebdfe86",
+        "asset": "week4/reel-dec31-bio-formulas.mp4"
+      },
+      {
+        "date": "2027-01-03",
+        "buffer_post_id": "6b373fb2392b2fb2d388971b",
+        "asset": "week4/jan03-slide-01..08.png"
+      },
+      {
+        "date": "2027-01-03",
+        "buffer_post_id": "6b373fb24ded4d9c91c8841f",
+        "asset": "week4/reel-jan03-guess-the-look.mp4"
+      }
+    ]
   }
 }

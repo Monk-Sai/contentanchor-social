@@ -19,12 +19,37 @@
   "alt": "A cream and amber link page for Odessa Vane, a novelist, with fanned book pages in a rounded frame and her new book, The Winter Ledger, for sale.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": {
-      "date": "2026-12-21",
-      "buffer_post_id": "6b261c094d1fecd24a8bed18",
-      "asset": "week3/pin-dec21-author-journal.png",
-      "board": "Link in bio templates"
-    },
-    "instagram": null
+    "pinterest": [
+      {
+        "date": "2026-12-21",
+        "buffer_post_id": "6b261c094d1fecd24a8bed18",
+        "asset": "week3/pin-dec21-author-journal.png",
+        "board": "Link in bio templates"
+      },
+      {
+        "date": "2027-01-03",
+        "buffer_post_id": "6b373fb185d68a419c0a54a9",
+        "asset": "week4/pin-jan03-guess-the-business.png",
+        "board": "Link in bio templates"
+      },
+      {
+        "date": "2027-01-03",
+        "buffer_post_id": "6b373fb35871fb99d540dbc7",
+        "asset": "week4/pin-jan03-six-looks.png",
+        "board": "Link in bio templates"
+      }
+    ],
+    "instagram": [
+      {
+        "date": "2027-01-03",
+        "buffer_post_id": "6b373fb2392b2fb2d388971b",
+        "asset": "week4/jan03-slide-01..08.png"
+      },
+      {
+        "date": "2027-01-03",
+        "buffer_post_id": "6b373fb24ded4d9c91c8841f",
+        "asset": "week4/reel-jan03-guess-the-look.mp4"
+      }
+    ]
   }
 }

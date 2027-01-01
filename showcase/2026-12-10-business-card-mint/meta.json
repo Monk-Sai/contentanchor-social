@@ -19,16 +19,36 @@
   "alt": "A fresh mint green link page for Clove & Mint Dental, a Columbus family dentist, with a bamboo toothbrush photo, a Book a cleaning button and office hours.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": {
-      "date": "2027-01-01",
-      "buffer_post_id": "6b349ce283506ddadd1be3eb",
-      "asset": "week4/pin-jan01-five-questions.png",
-      "board": "Link in bio templates"
-    },
-    "instagram": {
-      "date": "2027-01-01",
-      "buffer_post_id": "6b349ce2f825697b229cbfc7",
-      "asset": "week4/jan01-slide-01.png"
-    }
+    "pinterest": [
+      {
+        "date": "2027-01-01",
+        "buffer_post_id": "6b349ce283506ddadd1be3eb",
+        "asset": "week4/pin-jan01-five-questions.png",
+        "board": "Link in bio templates"
+      },
+      {
+        "date": "2027-01-03",
+        "buffer_post_id": "6b373fb35871fb99d540dbc7",
+        "asset": "week4/pin-jan03-six-looks.png",
+        "board": "Link in bio templates"
+      }
+    ],
+    "instagram": [
+      {
+        "date": "2027-01-01",
+        "buffer_post_id": "6b349ce2f825697b229cbfc7",
+        "asset": "week4/jan01-slide-01.png"
+      },
+      {
+        "date": "2027-01-03",
+        "buffer_post_id": "6b373fb2392b2fb2d388971b",
+        "asset": "week4/jan03-slide-01..08.png"
+      },
+      {
+        "date": "2027-01-03",
+        "buffer_post_id": "6b373fb24ded4d9c91c8841f",
+        "asset": "week4/reel-jan03-guess-the-look.mp4"
+      }
+    ]
   }
 }

@@ -19,12 +19,31 @@
   "alt": "A warm oatmeal link page for Morning Fold, a Minneapolis bakery, with a croissant photo header, a pre-order button and two product cards with prices.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": {
-      "date": "2026-12-29",
-      "buffer_post_id": "6b30a83a37f76de5f0c8c3b9",
-      "asset": "week4/pin-dec29-shop-pro-linen.png",
-      "board": "Link in bio templates"
-    },
-    "instagram": null
+    "pinterest": [
+      {
+        "date": "2026-12-29",
+        "buffer_post_id": "6b30a83a37f76de5f0c8c3b9",
+        "asset": "week4/pin-dec29-shop-pro-linen.png",
+        "board": "Link in bio templates"
+      },
+      {
+        "date": "2027-01-03",
+        "buffer_post_id": "6b373fb35871fb99d540dbc7",
+        "asset": "week4/pin-jan03-six-looks.png",
+        "board": "Link in bio templates"
+      }
+    ],
+    "instagram": [
+      {
+        "date": "2027-01-03",
+        "buffer_post_id": "6b373fb2392b2fb2d388971b",
+        "asset": "week4/jan03-slide-01..08.png"
+      },
+      {
+        "date": "2027-01-03",
+        "buffer_post_id": "6b373fb24ded4d9c91c8841f",
+        "asset": "week4/reel-jan03-guess-the-look.mp4"
+      }
+    ]
   }
 }

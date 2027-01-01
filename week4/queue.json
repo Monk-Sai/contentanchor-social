@@ -1273,8 +1273,8 @@
    "2026-12-10-business-card-mint",
    "2026-12-10-real-estate-paper"
   ],
-  "status": "made",
-  "buffer_post_id": null
+  "status": "queued",
+  "buffer_post_id": "6b373fb2392b2fb2d388971b"
  },
  {
   "id": "jan03-yt-slides",
@@ -1331,8 +1331,8 @@
    "2026-12-10-business-card-mint",
    "2026-12-10-real-estate-paper"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b373fb24ded4d9c91c8841f",
   "made_with": "motion-reel"
  },
  {
@@ -1388,8 +1388,8 @@
   "showcase": [
    "2026-12-10-author-journal"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b373fb185d68a419c0a54a9",
   "made_with": "motion-reel"
  },
  {
@@ -1422,8 +1422,8 @@
    "2026-12-10-business-card-mint",
    "2026-12-10-real-estate-paper"
   ],
-  "status": "made",
-  "buffer_post_id": null,
+  "status": "queued",
+  "buffer_post_id": "6b373fb35871fb99d540dbc7",
   "made_with": "motion-reel"
  }
 ]
