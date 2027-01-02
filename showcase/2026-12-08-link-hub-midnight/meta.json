@@ -16,12 +16,26 @@
   "alt": "A dark link in bio page for a made-up Bengaluru pottery studio, with a photo card for a new speckled mug drop marked NEW, a sky blue shop button and a photo card for a Saturday wheel class showing a teacher guiding a child's hands on the wheel.",
   "built_by": "claude-code",
   "posted": {
-    "pinterest": {
-      "date": "2026-12-15",
-      "buffer_post_id": "6b17bf099f970713727cf7af",
-      "asset": "week2/pin-dec15-link-hub-midnight.png",
-      "board": "Link in bio templates"
-    },
+    "pinterest": [
+      {
+        "date": "2026-12-15",
+        "buffer_post_id": "6b17bf099f970713727cf7af",
+        "asset": "week2/pin-dec15-link-hub-midnight.png",
+        "board": "Link in bio templates"
+      },
+      {
+        "date": "2027-01-04",
+        "buffer_post_id": "6b38911f4ded4d9c91598494",
+        "asset": "week5/pin-jan04-bio-anatomy.png",
+        "board": "Link in bio templates"
+      },
+      {
+        "date": "2027-01-04",
+        "buffer_post_id": "6b3891304ded4d9c915988d8",
+        "asset": "week5/pin-jan04-before-after.png",
+        "board": "Link in bio templates"
+      }
+    ],
     "instagram": [
       {
         "date": "2026-12-13",
@@ -37,6 +51,16 @@
         "date": "2026-12-20",
         "buffer_post_id": "6b24caa297d06a145ab164b7",
         "asset": "week2/reel-dec20-five-looks.mp4"
+      },
+      {
+        "date": "2027-01-04",
+        "buffer_post_id": "6b38912f57624d7ef7282783",
+        "asset": "week5/jan04-slide-01..08.png"
+      },
+      {
+        "date": "2027-01-04",
+        "buffer_post_id": "6b38912f5871fb99d5d22f99",
+        "asset": "week5/reel-jan04-fix-my-bio-edits.mp4"
       }
     ]
   }
